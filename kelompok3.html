@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Kelompok 3 — Matriks</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+  chtml: { scale: 1.08 }
+};
+</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div id="progress"></div><div id="glow"></div><canvas id="bg"></canvas>
+<nav>
+<a class="logo" href="index.html">Mat<i>e</i>matika</a>
+<div class="links">
+<a href="index.html">Beranda</a>
+<a href="kelompok1.html">K1</a>
+<a class="" href="kelompok2.html">K2</a>
+<a class="active" href="kelompok3.html">K3</a>
+<a class="" href="kelompok4.html">K4</a>
+<a class="" href="kelompok5.html">K5</a>
+<button aria-label="Ganti tema" class="icon-btn" id="themeBtn">🌙</button>
+</div>
+</nav>
+<header class="page-hero" style="--c:#f0a3a3">
+<p class="crumb"><a href="index.html">Beranda</a> / Kelompok 3</p>
+<div class="sym">A</div>
+<h1>Matriks</h1>
+<p class="sub">Mengenal susunan baris dan kolom, operasi matriks, determinan, invers, serta pemodelan masalah.</p>
+<div class="members"><span class="chip">Anggota 1</span><span class="chip">Anggota 2</span><span class="chip">Anggota 3</span></div>
+</header>
+<section><h2 class="reveal">Tujuan Pembelajaran</h2><p class="sub reveal">Materi matriks disusun mengikuti pokok bahasan matriks pada Matematika Tingkat Lanjut Kelas XI Edisi Revisi, </p><div class="materi">
+<article class="card reveal"><h3>Kemampuan yang akan dipelajari</h3>
+<ol class="steps">
+<li>Mengidentifikasi jenis matriks berdasarkan ordo dan elemen penyusunnya.</li>
+<li>Menentukan transpose dan kesamaan dua matriks.</li>
+<li>Melakukan penjumlahan, pengurangan, dan perkalian skalar.</li>
+<li>Melakukan perkalian dua matriks dengan memperhatikan kesesuaian ordo.</li>
+<li>Menentukan determinan matriks berordo 2 × 2 dan 3 × 3.</li>
+<li>Menentukan invers matriks serta menerapkannya pada masalah kontekstual.</li>
+</ol>
+</article>
+</div></section>
+<section><h2 class="reveal">A. Pengertian dan Notasi Matriks</h2><p class="sub reveal">Matriks menyajikan data atau bilangan secara teratur dalam baris dan kolom. Setiap elemen mempunyai posisi yang dapat ditentukan melalui nomor baris dan kolom.</p><div class="materi">
+<article class="card reveal"><h3>1. Pengertian Matriks dan Ordo</h3>
+<p><b>Matriks</b> adalah susunan bilangan berbentuk persegi panjang yang diatur dalam baris dan kolom. Matriks biasanya ditulis menggunakan huruf kapital, misalnya \(A\), sedangkan elemennya ditulis dengan huruf kecil yang memiliki indeks.</p>
+<div class="formula">\[
+A=\begin{bmatrix}a_{11}&amp;a_{12}&amp;\cdots&amp;a_{1n}\\a_{21}&amp;a_{22}&amp;\cdots&amp;a_{2n}\\\vdots&amp;\vdots&amp;\ddots&amp;\vdots\\a_{m1}&amp;a_{m2}&amp;\cdots&amp;a_{mn}\end{bmatrix}_{m\times n}
+\]</div><p>Ordo matriks ditulis \(m\times n\), dengan \(m\) menyatakan banyak baris dan \(n\) menyatakan banyak kolom. Elemen \(a_{ij}\) berarti elemen pada baris ke-\(i\) dan kolom ke-\(j\).</p>
+<details><summary>Contoh membaca ordo dan elemen</summary>
+<p>Diberikan matriks:</p>
+<div class="formula">\[
+A=\begin{bmatrix}2&amp;-1&amp;4\\0&amp;3&amp;5\end{bmatrix}
+\]</div><p>Matriks tersebut mempunyai 2 baris dan 3 kolom, sehingga ordonya \(2\times3\). Elemen baris pertama kolom kedua adalah \(a_{12}=-1\), sedangkan elemen baris kedua kolom ketiga adalah \(a_{23}=5\).</p>
+</details>
+</article>
+<article class="card reveal">
+<h3>2. Jenis-Jenis Matriks</h3>
+<p>Jenis matriks ditentukan oleh banyak baris dan kolom serta pola elemen-elemennya. Berikut jenis-jenis matriks yang umum dipelajari.</p>
+<ul class="steps">
+<li><b>Matriks baris:</b> hanya memiliki satu baris.</li>
+<li><b>Matriks kolom:</b> hanya memiliki satu kolom.</li>
+<li><b>Matriks persegi panjang:</b> banyak baris tidak sama dengan banyak kolom.</li>
+<li><b>Matriks persegi:</b> banyak baris sama dengan banyak kolom.</li>
+<li><b>Matriks nol:</b> semua elemennya bernilai nol.</li>
+<li><b>Matriks diagonal:</b> matriks persegi yang semua elemen di luar diagonal utamanya bernilai nol.</li>
+<li><b>Matriks skalar:</b> matriks diagonal yang semua elemen diagonal utamanya sama.</li>
+<li><b>Matriks identitas:</b> matriks diagonal yang semua elemen diagonal utamanya bernilai satu.</li>
+<li><b>Matriks segitiga atas:</b> semua elemen di bawah diagonal utama bernilai nol.</li>
+<li><b>Matriks segitiga bawah:</b> semua elemen di atas diagonal utama bernilai nol.</li>
+<li><b>Matriks simetris:</b> matriks persegi yang memenuhi \(A^T=A\).</li>
+<li><b>Matriks antisimetri:</b> matriks persegi yang memenuhi \(A^T=-A\).</li>
+</ul>
+<p>Contoh-contoh bentuk matriks:</p>
+<div class="formula">\[
+\begin{aligned}
+R&amp;=\begin{bmatrix}2&amp;-1&amp;4\end{bmatrix}
+&amp; C&amp;=\begin{bmatrix}3\\0\\5\end{bmatrix}\\
+M&amp;=\begin{bmatrix}1&amp;2&amp;3\\4&amp;5&amp;6\end{bmatrix}
+&amp; Q&amp;=\begin{bmatrix}1&amp;2\\3&amp;4\end{bmatrix}\\
+O&amp;=\begin{bmatrix}0&amp;0\\0&amp;0\end{bmatrix}
+&amp; I_2&amp;=\begin{bmatrix}1&amp;0\\0&amp;1\end{bmatrix}\\
+D&amp;=\begin{bmatrix}4&amp;0\\0&amp;-2\end{bmatrix}
+&amp; \lambda I_2&amp;=\begin{bmatrix}3&amp;0\\0&amp;3\end{bmatrix}\\
+U&amp;=\begin{bmatrix}1&amp;2\\0&amp;3\end{bmatrix}
+&amp; L&amp;=\begin{bmatrix}1&amp;0\\4&amp;3\end{bmatrix}\\
+S&amp;=\begin{bmatrix}1&amp;2\\2&amp;4\end{bmatrix}
+&amp; K&amp;=\begin{bmatrix}0&amp;2\\-2&amp;0\end{bmatrix}
+\end{aligned}
+\]</div>
+<p>R adalah matriks baris, C matriks kolom, M matriks persegi panjang, Q matriks persegi, O matriks nol, I₂ matriks identitas, D matriks diagonal, λI₂ matriks skalar, U matriks segitiga atas, L matriks segitiga bawah, S matriks simetris, dan K matriks antisimetri.</p>
+</article>
+<article class="card reveal"><h3>3. Kesamaan Dua Matriks</h3>
+<p>Dua matriks dikatakan sama apabila memiliki ordo yang sama dan setiap elemen yang seletak bernilai sama. Kesamaan matriks dapat digunakan untuk menentukan nilai variabel yang belum diketahui.</p>
+<div class="formula">\[
+A=B\iff a_{ij}=b_{ij}\quad\text{untuk setiap }i,j
+\]</div><details><summary>Contoh soal</summary>
+<p>Jika:</p>
+<div class="formula">\[
+\begin{bmatrix}x&amp;2\\3&amp;y\end{bmatrix}=\begin{bmatrix}5&amp;2\\3&amp;-1\end{bmatrix}
+\]</div><p>Elemen yang seletak harus sama, sehingga:</p>
+<div class="formula">\[
+\begin{aligned}x&amp;=5\\y&amp;=-1\end{aligned}
+\]</div><p>Jadi, \(x=5\) dan \(y=-1\).</p>
+</details>
+</article>
+<article class="card reveal"><h3>4. Transpose Matriks</h3>
+<p>Transpose adalah matriks yang diperoleh dengan menukar baris menjadi kolom dan kolom menjadi baris. Transpose matriks \(A\) ditulis \(A^T\).</p>
+<div class="formula">\[
+A=\begin{bmatrix}1&amp;2&amp;3\\4&amp;5&amp;6\end{bmatrix}\quad\Longrightarrow\quad A^T=\begin{bmatrix}1&amp;4\\2&amp;5\\3&amp;6\end{bmatrix}
+\]</div><p>Jika matriks semula berordo \(m\times n\), maka transposenya berordo \(n\times m\).</p>
+</article>
+</div></section>
+<section><h2 class="reveal">B. Operasi pada Matriks</h2><p class="sub reveal">Operasi matriks mengikuti aturan ordo dan posisi elemen. Tidak semua dua matriks dapat langsung dijumlahkan atau dikalikan.</p><div class="materi">
+<article class="card reveal"><h3>1. Penjumlahan dan Pengurangan Matriks</h3>
+<p>Dua matriks hanya dapat dijumlahkan atau dikurangkan apabila keduanya mempunyai ordo yang sama. Operasi dilakukan terhadap elemen-elemen yang menempati posisi sama.</p>
+<div class="formula">\[
+A+B=[a_{ij}+b_{ij}]
+\]</div><div class="formula">\[
+A-B=[a_{ij}-b_{ij}]
+\]</div><details><summary>Contoh penjumlahan</summary>
+<p>Hitung \(A+B\) jika:</p>
+<div class="formula">\[
+A=\begin{bmatrix}1&amp;2\\3&amp;4\end{bmatrix},\qquad B=\begin{bmatrix}5&amp;-1\\2&amp;0\end{bmatrix}
+\]</div><div class="formula">\[
+\begin{aligned}A+B&amp;=\begin{bmatrix}1+5&amp;2+(-1)\\3+2&amp;4+0\end{bmatrix}\\&amp;=\boxed{\begin{bmatrix}6&amp;1\\5&amp;4\end{bmatrix}}\end{aligned}
+\]</div><p>Setiap elemen dijumlahkan dengan elemen yang seletak.</p>
+</details>
+</article>
+<article class="card reveal"><h3>2. Perkalian Skalar dengan Matriks</h3>
+<p>Skalar adalah bilangan real. Perkalian skalar dengan matriks dilakukan dengan mengalikan setiap elemen matriks dengan skalar tersebut. Ordo matriks tidak berubah.</p>
+<div class="formula">\[
+kA=[ka_{ij}]
+\]</div><details><summary>Contoh soal</summary>
+<p>Tentukan \(2A\) untuk:</p>
+<div class="formula">\[
+A=\begin{bmatrix}1&amp;-2\\3&amp;0\end{bmatrix}
+\]</div><div class="formula">\[
+2A=\begin{bmatrix}2(1)&amp;2(-2)\\2(3)&amp;2(0)\end{bmatrix}=\boxed{\begin{bmatrix}2&amp;-4\\6&amp;0\end{bmatrix}}
+\]</div><p>Semua elemen dikalikan 2.</p>
+</details>
+</article>
+<article class="card reveal"><h3>3. Perkalian Dua Matriks</h3>
+<p>Perkalian matriks \(A\) berordo \(m\times n\) dengan matriks \(B\) berordo \(n\times p\) dapat dilakukan karena jumlah kolom A sama dengan jumlah baris B. Hasil perkaliannya berordo \(m\times p\).</p>
+<div class="formula">\[
+(m\times n)(n\times p)\longrightarrow(m\times p)
+\]</div><div class="formula">\[
+AB=\begin{bmatrix}a_{11}b_{11}+a_{12}b_{21}&a_{11}b_{12}+a_{12}b_{22}\\a_{21}b_{11}+a_{22}b_{21}&a_{21}b_{12}+a_{22}b_{22}\end{bmatrix}
+\]</div><p>Elemen hasil diperoleh dari perkalian elemen pada baris matriks pertama dengan elemen pada kolom matriks kedua, kemudian hasilnya dijumlahkan. Perkalian matriks pada umumnya tidak komutatif, sehingga \(AB\) belum tentu sama dengan \(BA\).</p>
+<details><summary>Contoh perkalian matriks</summary>
+<p>Diketahui:</p>
+<div class="formula">\[
+A=\begin{bmatrix}1&amp;2\\3&amp;4\end{bmatrix},\qquad B=\begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}
+\]</div><p>Hitung setiap elemen hasil perkalian:</p>
+<div class="formula">\[
+\begin{aligned}AB&amp;=\begin{bmatrix}(1)(0)+(2)(1)&amp;(1)(1)+(2)(0)\\(3)(0)+(4)(1)&amp;(3)(1)+(4)(0)\end{bmatrix}\\&amp;=\boxed{\begin{bmatrix}2&amp;1\\4&amp;3\end{bmatrix}}\end{aligned}
+\]</div><p>Jadi, hasil perkalian \(AB\) adalah matriks berordo \(2\times2\) seperti di atas.</p>
+</details>
+</article>
+</div></section>
+<section><h2 class="reveal">C. Determinan Matriks</h2><p class="sub reveal">Determinan adalah nilai skalar yang dapat dihitung dari matriks persegi. Determinan digunakan, antara lain, untuk memeriksa apakah suatu matriks mempunyai invers.</p><div class="materi">
+<article class="card reveal"><h3>1. Determinan Matriks Ordo 2 × 2</h3>
+<p>Untuk matriks persegi berordo \(2\times2\), determinan diperoleh dari hasil kali elemen diagonal utama dikurangi hasil kali elemen diagonal lainnya.</p>
+<div class="formula">\[
+A=\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix}\qquad\det(A)=ad-bc
+\]</div><details><summary>Contoh soal</summary>
+<p>Tentukan determinan matriks:</p>
+<div class="formula">\[
+A=\begin{bmatrix}2&amp;3\\1&amp;4\end{bmatrix}
+\]</div><div class="formula">\[
+\begin{aligned}\det(A)&amp;=(2)(4)-(3)(1)\\&amp;=8-3\\&amp;=\boxed{5}\end{aligned}
+\]</div><p>Determinan matriks A adalah 5.</p>
+</details>
+</article>
+<article class="card reveal"><h3>2. Determinan Matriks Ordo 3 × 3 (Aturan Sarrus)</h3>
+<p>Untuk matriks berordo \(3\times3\), salah satu cara yang dapat digunakan adalah aturan Sarrus. Jumlah hasil kali diagonal turun dikurangi jumlah hasil kali diagonal naik. Aturan ini khusus digunakan untuk matriks berordo \(3\times3\).</p>
+<div class="formula">\[
+A=\begin{bmatrix}a&amp;b&amp;c\\d&amp;e&amp;f\\g&amp;h&amp;i\end{bmatrix}
+\]</div><div class="formula">\[
+\det(A)=aei+bfg+cdh-ceg-bdi-afh
+\]</div><details><summary>Contoh soal dan pembahasan</summary>
+<p>Hitung determinan:</p>
+<div class="formula">\[
+A=\begin{bmatrix}1&amp;2&amp;3\\0&amp;1&amp;4\\5&amp;6&amp;0\end{bmatrix}
+\]</div><div class="formula">\[
+\begin{aligned}\det(A)&amp;=(1)(1)(0)+(2)(4)(5)+(3)(0)(6)\\&amp;\quad-(3)(1)(5)-(2)(0)(0)-(1)(4)(6)\\&amp;=0+40+0-15-0-24\\&amp;=\boxed{1}\end{aligned}
+\]</div><p>Jadi, determinan matriks A adalah 1.</p>
+</details>
+</article>
+<article class="card reveal"><h3>3. Makna Determinan</h3>
+<p>Nilai determinan menentukan apakah matriks persegi mempunyai invers. Jika determinan sama dengan nol, matriks disebut singular dan tidak mempunyai invers. Jika determinan tidak sama dengan nol, matriks disebut nonsingular dan mempunyai invers.</p>
+<div class="formula">\[
+\det(A)=0\Rightarrow A\text{ singular}
+\]</div><div class="formula">\[
+\det(A)\ne0\Rightarrow A\text{ nonsingular}
+\]</div><p>Determinan bukan matriks baru, melainkan sebuah nilai bilangan yang dihasilkan dari matriks persegi.</p>
+</article>
+</div></section>
+<section><h2 class="reveal">D. Invers Matriks</h2><p class="sub reveal">Invers matriks merupakan matriks yang jika dikalikan dengan matriks asal menghasilkan matriks identitas. Invers hanya ada apabila matriks persegi tersebut nonsingular.</p><div class="materi">
+<article class="card reveal"><h3>1. Pengertian Invers Matriks</h3>
+<p>Invers dari matriks \(A\) ditulis \(A^{-1}\). Hubungan matriks dengan inversnya adalah:</p>
+<div class="formula">\[
+AA^{-1}=A^{-1}A=I
+\]</div><p>Simbol \(I\) menyatakan matriks identitas. Tidak semua matriks mempunyai invers; syaratnya matriks harus persegi dan determinannya tidak nol.</p>
+</article>
+<article class="card reveal"><h3>2. Rumus Invers Matriks Ordo 2 × 2</h3>
+<p>Jika matriks \(A\) berordo \(2\times2\), inversnya dapat dihitung dengan menukar posisi elemen diagonal utama, mengubah tanda dua elemen lainnya, lalu membagi seluruh elemen dengan determinan matriks.</p>
+<div class="formula">\[
+A=\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix}
+\]</div><div class="formula">\[
+A^{-1}=\frac{1}{ad-bc}\begin{bmatrix}d&amp;-b\\-c&amp;a\end{bmatrix},\qquad ad-bc\ne0
+\]</div><details><summary>Contoh soal dan pembahasan</summary>
+<p>Tentukan invers matriks:</p>
+<div class="formula">\[
+A=\begin{bmatrix}2&amp;3\\1&amp;4\end{bmatrix}
+\]</div><p><b>Langkah 1:</b> Hitung determinan.</p>
+<div class="formula">\[
+\det(A)=(2)(4)-(3)(1)=5
+\]</div><p><b>Langkah 2:</b> Tukar elemen diagonal utama dan ubah tanda elemen di luar diagonal.</p>
+<div class="formula">\[
+\begin{aligned}A^{-1}&amp;=\frac{1}{5}\begin{bmatrix}4&amp;-3\\-1&amp;2\end{bmatrix}\\&amp;=\boxed{\begin{bmatrix}\frac45&amp;-\frac35\\-\frac15&amp;\frac25\end{bmatrix}}\end{aligned}
+\]</div><p><b>Langkah 3:</b> Periksa bahwa \(AA^{-1}=I\). Karena determinan bernilai 5 dan bukan nol, invers matriks ada.</p>
+</details>
+</article>
+<article class="card reveal"><h3>3. Invers Matriks Ordo 3 × 3</h3>
+<p>Untuk matriks persegi berordo \(3\times3\), invers dapat ditentukan menggunakan matriks adjoin (adjugat). Matriks adjoin adalah transpose dari matriks kofaktor.</p>
+<div class="formula">\[
+A^{-1}=\frac{1}{\det(A)}\operatorname{Adj}(A),\qquad\det(A)\ne0
+\]</div><p>Langkah umumnya adalah menghitung determinan, menyusun matriks kofaktor, mentranspos matriks kofaktor untuk memperoleh adjoin, lalu mengalikan adjoin dengan kebalikan determinan.</p>
+<p>Rumus tersebut berlaku untuk matriks persegi yang determinannya tidak nol.</p>
+</article>
+</div></section>
+<section><h2 class="reveal">E. Penerapan Matriks pada Sistem Persamaan Linear</h2><p class="sub reveal">Matriks dapat digunakan untuk menyusun sistem persamaan linear dalam bentuk yang ringkas. Metode ini membantu menyelesaikan beberapa persamaan secara terstruktur.</p><div class="materi">
+<article class="card reveal"><h3>Model Matriks AX = B</h3>
+<p>Perhatikan sistem persamaan linear dua variabel berikut:</p>
+<div class="formula">\[
+\begin{cases}x+2y=5\\3x+4y=11\end{cases}
+\]</div><p>Koefisien, variabel, dan konstanta dapat disusun menjadi matriks:</p>
+<div class="formula">\[
+\underbrace{\begin{bmatrix}1&amp;2\\3&amp;4\end{bmatrix}}_{A}\underbrace{\begin{bmatrix}x\\y\end{bmatrix}}_{X}=\underbrace{\begin{bmatrix}5\\11\end{bmatrix}}_{B}
+\]</div><p>Jika \(A\) mempunyai invers, kedua ruas dapat dikalikan dengan \(A^{-1}\) dari sebelah kiri sehingga diperoleh \(X=A^{-1}B\).</p>
+<div class="formula">\[
+X=A^{-1}B
+\]</div><details><summary>Penyelesaian contoh</summary>
+<p>Determinan matriks koefisien:</p>
+<div class="formula">\[
+\det(A)=(1)(4)-(2)(3)=-2\ne0
+\]</div><p>Karena determinan tidak nol, invers ada.</p>
+<div class="formula">\[
+\begin{aligned}A^{-1}&amp;=-\frac12\begin{bmatrix}4&amp;-2\\-3&amp;1\end{bmatrix}\\X&amp;=A^{-1}B\\&amp;=-\frac12\begin{bmatrix}4&amp;-2\\-3&amp;1\end{bmatrix}\begin{bmatrix}5\\11\end{bmatrix}\\&amp;=\begin{bmatrix}1\\2\end{bmatrix}\end{aligned}
+\]</div><p>Jadi, penyelesaian sistem persamaan tersebut adalah \(x=1\) dan \(y=2\).</p>
+</details>
+</article>
+</div></section>
+<section><h2 class="reveal">F. Ringkasan Rumus Matriks</h2><p class="sub reveal">Ringkasan ini memuat notasi utama yang digunakan pada pembahasan matriks.</p><div class="materi">
+<article class="card reveal"><h3>Ordo dan Transpose</h3>
+<div class="formula">\[
+A=[a_{ij}]_{m\times n}\qquad (A^T)_{ij}=a_{ji}
+\]</div><div class="formula">\[
+(m\times n)^T=n\times m
+\]</div>
+</article>
+<article class="card reveal"><h3>Operasi Matriks</h3>
+<div class="formula">\[
+(A+B)_{ij}=a_{ij}+b_{ij}
+\]</div><div class="formula">\[
+(A-B)_{ij}=a_{ij}-b_{ij}
+\]</div><div class="formula">\[
+(kA)_{ij}=ka_{ij}
+\]</div><div class="formula">\[
+AB=\begin{bmatrix}a_{11}b_{11}+a_{12}b_{21}&a_{11}b_{12}+a_{12}b_{22}\\a_{21}b_{11}+a_{22}b_{21}&a_{21}b_{12}+a_{22}b_{22}\end{bmatrix}
+\]</div>
+</article>
+<article class="card reveal"><h3>Determinan dan Invers</h3>
+<div class="formula">\[
+\det\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix}=ad-bc
+\]</div><div class="formula">\[
+A^{-1}=\frac{1}{ad-bc}\begin{bmatrix}d&amp;-b\\-c&amp;a\end{bmatrix}
+\]</div><div class="formula">\[
+A^{-1}=\frac{1}{\det(A)}\operatorname{Adj}(A),\quad\det(A)\ne0
+\]</div>
+</article>
+</div></section>
+<section><h2 class="reveal">Simulasi Interaktif</h2><p class="sub reveal">Masukkan elemen matriks A dan B, lalu pilih operasi. Hasil akan ditampilkan sebagai matriks dengan susunan baris dan kolom yang benar.</p>
+<div class="card widget reveal" data-widget="matrix"><h3>Kalkulator Matriks 2 × 2</h3><p class="hint">Isi elemen-elemen matriks A dan B. Pilih operasi yang ingin dihitung.</p>
+<p class="hint">Matriks A</p><div class="row"><div><label>a₁₁</label><input name="a11" type="number" value="1"/></div><div><label>a₁₂</label><input name="a12" type="number" value="2"/></div><div><label>a₂₁</label><input name="a21" type="number" value="3"/></div><div><label>a₂₂</label><input name="a22" type="number" value="4"/></div></div>
+<p class="hint" style="margin-top:.8rem">Matriks B</p><div class="row"><div><label>b₁₁</label><input name="b11" type="number" value="0"/></div><div><label>b₁₂</label><input name="b12" type="number" value="1"/></div><div><label>b₂₁</label><input name="b21" type="number" value="1"/></div><div><label>b₂₂</label><input name="b22" type="number" value="0"/></div></div>
+<label>Operasi</label><select></select><div class="out"></div></div></section>
+<section><h2 class="reveal">Uji Pemahaman</h2><div class="card reveal"><div id="quiz"></div><p id="score"></p></div>
+<script id="quiz-data" type="application/json">
+[
+{"q":"Matriks dengan 2 baris dan 3 kolom mempunyai ordo ...","o":["3 × 2","2 × 3","2 × 2","3 × 3"],"a":1},
+{"q":"Transpose matriks [ [1,2], [3,4] ] adalah ...","o":["[[1,3],[2,4]]","[[4,3],[2,1]]","[[1,2],[3,4]]","[[2,1],[4,3]]"],"a":0},
+{"q":"Penjumlahan dua matriks dapat dilakukan jika ...","o":["ordo keduanya sama","jumlah kolom A sama dengan baris B","determinan keduanya nol","keduanya matriks persegi saja"],"a":0},
+{"q":"Determinan [[2,3],[1,4]] adalah ...","o":["5","11","8","−5"],"a":0},
+{"q":"Determinan matriks 3 × 3 pada contoh materi adalah ...","o":["0","1","5","−1"],"a":1},
+{"q":"Matriks persegi mempunyai invers jika ...","o":["semua elemen positif","determinan sama dengan nol","determinan tidak sama dengan nol","jumlah baris berbeda dari kolom"],"a":2}
+]
+</script></section>
+<section><div class="pager"><a class="btn ghost" href="kelompok2.html">← Kelompok 2</a><a class="btn" href="kelompok4.html">Kelompok 4 →</a></div></section>
+<section class="source-note"><h2>Referensi Pembelajaran</h2><p>Materi mengacu pada Bab 1 “Matriks” dalam buku Matematika Tingkat Lanjut untuk SMA/MA Kelas XI (Edisi Revisi), </p><p><a href="https://buku.kemendikdasmen.go.id/katalog/matematika-tingkat-lanjut-untuk-sma-ma-kelas-xi-edisi-revisi" rel="noopener noreferrer" target="_blank">Buka katalog buku sumber ↗</a></p></section>
+<footer>Dibuat dengan 🩵 oleh Kelompok 1–5 · Tugas Matematika</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

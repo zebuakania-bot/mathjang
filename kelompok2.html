@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Kelompok 2 — Perbandingan Trigonometri</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+  chtml: { scale: 1.08 }
+};
+</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div id="progress"></div><div id="glow"></div><canvas id="bg"></canvas>
+<nav>
+<a class="logo" href="index.html">Mat<i>e</i>matika</a>
+<div class="links">
+<a href="index.html">Beranda</a>
+<a href="kelompok1.html">K1</a>
+<a class="active" href="kelompok2.html">K2</a>
+<a class="" href="kelompok3.html">K3</a>
+<a class="" href="kelompok4.html">K4</a>
+<a class="" href="kelompok5.html">K5</a>
+<button aria-label="Ganti tema" class="icon-btn" id="themeBtn">🌙</button>
+</div>
+</nav>
+<header class="page-hero" style="--c:#9b87f5">
+<p class="crumb"><a href="index.html">Beranda</a> / Kelompok 2</p>
+<div class="sym">θ</div>
+<h1>Perbandingan Trigonometri</h1>
+<p class="sub">Memahami hubungan antara sudut dan sisi pada segitiga siku-siku serta menerapkan perbandingan sinus, cosinus, dan tangen dalam permasalahan sehari-hari.</p>
+<div class="members"><span class="chip">Anggota 1</span><span class="chip">Anggota 2</span><span class="chip">Anggota 3</span></div>
+</header>
+<section><h2 class="reveal">Tujuan Pembelajaran</h2>
+<p class="sub reveal">Setelah mempelajari bab ini, peserta didik diharapkan memahami bahwa perbandingan trigonometri menunjukkan hubungan antara sudut dan sisi pada segitiga siku-siku, serta mampu menggunakannya untuk menyelesaikan permasalahan.</p>
+<div class="materi"><article class="card reveal"><h3>Kemampuan yang akan dipelajari</h3><ol class="steps">
+<li>Menamai sisi-sisi segitiga siku-siku berdasarkan sudut yang ditinjau.</li>
+<li>Menjelaskan dan menggunakan perbandingan tangen.</li>
+<li>Menentukan perbandingan sinus dan cosinus.</li>
+<li>Menggunakan sudut istimewa dalam perhitungan.</li>
+<li>Menyelesaikan masalah kontekstual dengan perbandingan trigonometri.</li>
+</ol></article></div></section>
+<section><h2 class="reveal">A. Mengenal Perbandingan Trigonometri</h2>
+<p class="sub reveal">Trigonometri merupakan metode pengukuran tidak langsung yang memanfaatkan hubungan antara sudut dan sisi segitiga. Pada bab ini, pembahasan dibatasi pada perbandingan trigonometri dalam segitiga siku-siku.</p>
+<div class="materi">
+<article class="card reveal"><h3>1. Segitiga Siku-Siku dan Teorema Pythagoras</h3>
+<p>Segitiga siku-siku mempunyai satu sudut sebesar \(90^\circ\). Sisi yang berhadapan dengan sudut siku-siku disebut sisi miring. Jika panjang kedua sisi siku-sikunya adalah \(a\) dan \(b\), sedangkan sisi miringnya \(c\), berlaku Teorema Pythagoras:</p>
+<div class="formula">\[a^2+b^2=c^2\]</div>
+<p>Konsep ini digunakan untuk menentukan panjang sisi yang belum diketahui sebelum menghitung perbandingan trigonometri.</p>
+<details><summary>Contoh soal</summary><p>Sebuah segitiga siku-siku memiliki sisi siku-siku 3 cm dan 4 cm. Panjang sisi miringnya:</p><div class="formula">\[\begin{aligned}c^2&=3^2+4^2\\&=9+16=25\\c&=\sqrt{25}=5\text{ cm}\end{aligned}\]</div><p>Jadi, panjang sisi miring adalah 5 cm.</p></details>
+</article>
+<article class="card reveal"><h3>2. Penamaan Sisi Segitiga Siku-Siku</h3>
+<p>Untuk sudut lancip \(\theta\), sisi-sisi segitiga dinamai berdasarkan letaknya terhadap sudut tersebut:</p>
+<ul class="steps"><li><b>Sisi depan:</b> sisi yang berhadapan dengan sudut \(\theta\).</li><li><b>Sisi samping:</b> sisi yang berdekatan dengan sudut \(\theta\), selain sisi miring.</li><li><b>Sisi miring:</b> sisi di hadapan sudut siku-siku dan merupakan sisi terpanjang.</li></ul>
+<p>Perlu diperhatikan bahwa sisi depan dan sisi samping bergantung pada sudut yang sedang ditinjau. Sisi miring selalu tetap.</p>
+</article>
+</div></section>
+<section><h2 class="reveal">B. Perbandingan Trigonometri</h2>
+<p class="sub reveal">Tiga perbandingan utama yang dipelajari adalah sinus, cosinus, dan tangen. Ketiganya membandingkan panjang sisi-sisi segitiga siku-siku terhadap sudut lancip tertentu.</p>
+<div class="materi">
+<article class="card reveal"><h3>1. Perbandingan Tangen</h3>
+<p>Tangen suatu sudut adalah perbandingan panjang sisi depan dengan panjang sisi samping.</p>
+<div class="formula">\[\boxed{\tan\theta=\frac{\text{sisi depan}}{\text{sisi samping}}}\]</div>
+<p>Tangen berguna ketika diketahui atau dicari tinggi dan jarak mendatar suatu objek.</p>
+<details><summary>Contoh soal dan pembahasan</summary><p>Sebuah tiang mempunyai bayangan sepanjang 6 m. Sudut elevasi dari ujung bayangan ke puncak tiang adalah \(45^\circ\). Tinggi pengamat diabaikan. Tentukan tinggi tiang.</p><div class="formula">\[\begin{aligned}\tan45^\circ&=\frac{h}{6}\\1&=\frac{h}{6}\\h&=6\text{ m}\end{aligned}\]</div><p>Jadi, tinggi tiang adalah 6 m.</p></details>
+</article>
+<article class="card reveal"><h3>2. Perbandingan Sinus dan Cosinus</h3>
+<p>Sinus membandingkan sisi depan dengan sisi miring, sedangkan cosinus membandingkan sisi samping dengan sisi miring.</p>
+<div class="formula">\[\boxed{\sin\theta=\frac{\text{sisi depan}}{\text{sisi miring}}}\]</div>
+<div class="formula">\[\boxed{\cos\theta=\frac{\text{sisi samping}}{\text{sisi miring}}}\]</div>
+<p>Gunakan sinus ketika sisi depan dan sisi miring terlibat. Gunakan cosinus ketika sisi samping dan sisi miring terlibat.</p>
+</article>
+<article class="card reveal"><h3>3. Memilih Perbandingan yang Tepat</h3>
+<p>Untuk memilih rumus, tentukan terlebih dahulu sudut yang diketahui, lalu identifikasi sisi yang diketahui dan sisi yang dicari.</p>
+<div class="table-wrap"><table class="tt"><thead><tr><th>Perbandingan</th><th>Hubungan sisi</th><th>Digunakan saat</th></tr></thead><tbody>
+<tr><td>Sinus</td><td>Depan / Miring</td><td>Sisi depan dan sisi miring</td></tr>
+<tr><td>Cosinus</td><td>Samping / Miring</td><td>Sisi samping dan sisi miring</td></tr>
+<tr><td>Tangen</td><td>Depan / Samping</td><td>Sisi depan dan sisi samping</td></tr>
+</tbody></table></div>
+<p>Jangan tertukar antara sisi depan dan sisi samping. Keduanya ditentukan berdasarkan sudut \(\theta\) yang sedang digunakan.</p>
+</article>
+<article class="card reveal"><h3>4. Sudut Istimewa</h3>
+<p>Sudut \(30^\circ\), \(45^\circ\), dan \(60^\circ\) disebut sudut istimewa karena nilai perbandingan trigonometri untuk sudut-sudut tersebut dapat dinyatakan secara eksak.</p>
+<div class="table-wrap"><table class="tt"><thead><tr><th>Sudut</th><th>\(\sin\theta\)</th><th>\(\cos\theta\)</th><th>\(\tan\theta\)</th></tr></thead><tbody>
+<tr><td>\(30^\circ\)</td><td>\(\frac12\)</td><td>\(\frac{\sqrt3}{2}\)</td><td>\(\frac{\sqrt3}{3}\)</td></tr>
+<tr><td>\(45^\circ\)</td><td>\(\frac{\sqrt2}{2}\)</td><td>\(\frac{\sqrt2}{2}\)</td><td>\(1\)</td></tr>
+<tr><td>\(60^\circ\)</td><td>\(\frac{\sqrt3}{2}\)</td><td>\(\frac12\)</td><td>\(\sqrt3\)</td></tr>
+</tbody></table></div>
+<p>Nilai tersebut dapat diperoleh dari segitiga siku-siku khusus, yaitu segitiga siku-siku sama kaki dan segitiga dengan sudut \(30^\circ\), \(60^\circ\), dan \(90^\circ\).</p>
+</article>
+</div></section>
+<section><h2 class="reveal">C. Pemanfaatan Perbandingan Trigonometri</h2>
+<p class="sub reveal">Perbandingan trigonometri memungkinkan pengukuran tidak langsung. Dengan mengetahui jarak tertentu dan sudut pengamatan, tinggi atau jarak objek dapat dihitung tanpa harus mengukurnya secara langsung.</p>
+<div class="materi">
+<article class="card reveal"><h3>1. Sudut Elevasi dan Sudut Depresi</h3>
+<p><b>Sudut elevasi</b> adalah sudut antara garis horizontal pengamat dan garis pandang ke objek yang berada lebih tinggi. <b>Sudut depresi</b> adalah sudut antara garis horizontal pengamat dan garis pandang ke objek yang berada lebih rendah.</p>
+<p>Kedua sudut tersebut digunakan untuk membentuk model segitiga siku-siku. Setelah sisi dan sudut ditandai, pilih sinus, cosinus, atau tangen sesuai informasi yang tersedia.</p>
+</article>
+<article class="card reveal"><h3>2. Menghitung Tinggi Gedung</h3>
+<p>Seseorang berdiri sejauh 20 m dari kaki gedung. Sudut elevasi ke puncak gedung adalah \(30^\circ\). Tinggi mata pengamat diabaikan. Tentukan tinggi gedung.</p>
+<p><b>Langkah 1:</b> Jarak mendatar 20 m merupakan sisi samping, sedangkan tinggi gedung \(h\) merupakan sisi depan. Maka digunakan tangen.</p>
+<div class="formula">\[\tan30^\circ=\frac{h}{20}\]</div>
+<p><b>Langkah 2:</b> Masukkan nilai sudut istimewa dan tentukan \(h\).</p>
+<div class="formula">\[\begin{aligned}\frac{\sqrt3}{3}&=\frac{h}{20}\\h&=20\cdot\frac{\sqrt3}{3}\\h&=\frac{20\sqrt3}{3}\approx11{,}55\text{ m}\end{aligned}\]</div>
+<p>Jadi, tinggi gedung sekitar 11,55 m.</p>
+</article>
+<article class="card reveal"><h3>3. Contoh Pemanfaatan dalam Kehidupan</h3>
+<ul class="steps"><li><b>Mengukur tinggi pohon atau tiang:</b> ukur jarak mendatar dari pengamat ke objek dan sudut elevasi ke puncaknya.</li><li><b>Pengukuran tinggi gunung atau gedung:</b> alat ukur sudut seperti teodolit membantu memperoleh sudut pengamatan untuk perhitungan tidak langsung.</li><li><b>Menentukan jarak atau posisi:</b> sudut pandang dan panjang sisi yang diketahui dapat digunakan untuk memperkirakan ukuran yang sulit diukur langsung.</li></ul>
+<p>Dalam menyelesaikan masalah nyata, buat sketsa, tandai sudut siku-siku, tuliskan data yang diketahui, kemudian tentukan perbandingan yang sesuai.</p>
+</article>
+</div></section>
+<section><h2 class="reveal">D. Ringkasan Rumus</h2><p class="sub reveal">Ringkasan ini memuat rumus yang digunakan dalam perbandingan trigonometri pada segitiga siku-siku.</p><div class="materi">
+<article class="card reveal"><h3>Teorema Pythagoras</h3><div class="formula">\[a^2+b^2=c^2\]</div><p>Dengan \(c\) sebagai sisi miring.</p></article>
+<article class="card reveal"><h3>Perbandingan Trigonometri</h3>
+<div class="formula">\[\sin\theta=\frac{\text{depan}}{\text{miring}}\qquad\cos\theta=\frac{\text{samping}}{\text{miring}}\]</div>
+<div class="formula">\[\tan\theta=\frac{\text{depan}}{\text{samping}}\]</div>
+</article></div></section>
+<section><h2 class="reveal">Simulasi Interaktif</h2><p class="sub reveal">Geser sudut lancip untuk melihat perubahan nilai sinus, cosinus, dan tangen. Simulasi ini membantu mengamati hubungan antara besar sudut dan nilai perbandingan trigonometri.</p>
+<div class="card widget reveal" data-widget="trig"><h3>Eksplorasi Perbandingan Trigonometri</h3><p class="hint">Atur besar sudut untuk melihat nilai ketiga perbandingan trigonometri.</p><label for="trig-angle">Sudut \(\theta\)</label><input id="trig-angle" max="89" min="1" type="range" value="45"/><canvas></canvas><div class="out"></div></div></section>
+<section><h2 class="reveal">Uji Pemahaman</h2><div class="card reveal"><div id="quiz"></div><p id="score"></p></div>
+<script id="quiz-data" type="application/json">
+[
+{"q":"Sisi yang berhadapan dengan sudut siku-siku disebut ...","o":["sisi depan","sisi samping","sisi miring","sisi alas"],"a":2},
+{"q":"Perbandingan sinus suatu sudut adalah ...","o":["depan/miring","samping/miring","depan/samping","miring/depan"],"a":0},
+{"q":"Perbandingan cosinus suatu sudut adalah ...","o":["depan/miring","samping/miring","depan/samping","miring/samping"],"a":1},
+{"q":"Jika sisi depan 6 dan sisi samping 8, nilai tangen sudutnya adalah ...","o":["3/4","4/3","6/10","8/10"],"a":0},
+{"q":"Nilai sin 30° adalah ...","o":["1/2","√2/2","√3/2","1"],"a":0},
+{"q":"Untuk menghitung tinggi gedung jika diketahui jarak mendatar dan sudut elevasi, perbandingan yang tepat adalah ...","o":["sinus","cosinus","tangen","tidak dapat ditentukan"],"a":2}
+]
+</script></section>
+<section class="source-note"><h2>Referensi Pembelajaran</h2><p>Materi Kelompok 2 disusun berdasarkan Bab 3 “Perbandingan Trigonometri” dalam buku <i>Matematika untuk SMA/MA/SMK/MAK Kelas X (Edisi Revisi)</i>, terutama penamaan sisi segitiga siku-siku, perbandingan tangen, sinus dan cosinus, sudut istimewa, serta pemanfaatan perbandingan trigonometri.</p><p><a href="https://buku.kemendikdasmen.go.id/katalog/matematika-untuk-smamasmkmak-kelas-x-edisi-revisi" rel="noopener noreferrer" target="_blank">Buka katalog buku sumber ↗</a></p></section>
+<section><div class="pager"><a class="btn ghost" href="kelompok1.html">← Kelompok 1</a><a class="btn" href="kelompok3.html">Kelompok 3 →</a></div></section>
+<section class="source-note">
+<h2>Referensi Pembelajaran</h2>
+<p>Materi perbandingan trigonometri mengacu pada Bab 3 “Perbandingan Trigonometri” dalam buku <i>Matematika untuk SMA/MA/SMK/MAK Kelas X (Edisi Revisi)</i>, khususnya perbandingan sinus, cosinus, tangen, perbandingan lainnya, sudut istimewa, serta pemanfaatannya. Materi vektor dan sistem koordinat disajikan sebagai bagian tersendiri dari topik kelompok.</p>
+<p><a href="https://buku.kemendikdasmen.go.id/katalog/matematika-untuk-smamasmkmak-kelas-x-edisi-revisi" rel="noopener noreferrer" target="_blank">Buka katalog buku sumber ↗</a></p>
+</section>
+<footer>Dibuat dengan 🩵 oleh Kelompok 1–5 · Tugas Matematika</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

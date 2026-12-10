@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Kelompok 5 — Penerapan Matematika dalam Teknologi Informasi</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+  chtml: { scale: 1.08 }
+};
+</script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div id="progress"></div><div id="glow"></div><canvas id="bg"></canvas>
+<nav>
+<a class="logo" href="index.html">Mat<i>e</i>matika</a>
+<div class="links">
+<a href="index.html">Beranda</a>
+<a href="kelompok1.html">K1</a>
+<a class="" href="kelompok2.html">K2</a>
+<a class="" href="kelompok3.html">K3</a>
+<a class="" href="kelompok4.html">K4</a>
+<a class="active" href="kelompok5.html">K5</a>
+<button aria-label="Ganti tema" class="icon-btn" id="themeBtn">🌙</button>
+</div>
+</nav>
+<header class="page-hero" style="--c:#f5c26b">
+<p class="crumb"><a href="index.html">Beranda</a> / Kelompok 5</p>
+<div class="sym">01</div>
+<h1>Penerapan Matematika dalam Teknologi Informasi</h1>
+<p class="sub">Mengenal matriks, logika, statistika, probabilitas, teori graf, teori bilangan, kompleksitas algoritma, dan IoT dalam penerapan teknologi informasi.</p>
+<div class="members"><span class="chip">Anggota 1</span><span class="chip">Anggota 2</span><span class="chip">Anggota 3</span></div>
+</header>
+<section><h2 class="reveal">Tujuan Pembelajaran</h2><p class="sub reveal">Materi ini mengikuti ringkasan “Matematika dalam Teknologi Informasi – Teori Abstrak atau Solusi Nyata?” yang diberikan, dengan cabang matematika, fungsi, contoh persamaan, dan penerapannya dalam TI.</p><div class="materi">
+<article class="card reveal"><h3>Kemampuan yang akan dipelajari</h3>
+<ol class="steps">
+<li>Menjelaskan peran matematika diskrit, logika, himpunan, relasi, dan graf.</li>
+<li>Memahami penggunaan vektor dan matriks dalam pengolahan data serta kecerdasan buatan.</li>
+<li>Menggunakan statistika dan probabilitas untuk memahami data dan ketidakpastian.</li>
+<li>Memahami hubungan teori bilangan dan aljabar dengan kriptografi.</li>
+<li>Menjelaskan penggunaan graf dan model matematika dalam jaringan komputer serta IoT.</li>
+<li>Mengenali notasi kompleksitas untuk membandingkan efisiensi algoritma.</li>
+</ol>
+</article>
+</div></section>
+<section><h2 class="reveal">A. Matriks (Aljabar Linear)</h2><p class="sub reveal">Matriks menyusun bilangan dalam baris dan kolom. Dalam TI, matriks digunakan untuk menyimpan serta mengolah data numerik, termasuk data gambar dan data yang diproses dalam kecerdasan buatan.</p><div class="materi">
+<article class="card reveal"><h3>1. Bentuk dan Ordo Matriks</h3><p>Contoh matriks berordo \(2\times2\):</p><div class="formula">\[A=\begin{bmatrix}2&amp;3\\4&amp;5\end{bmatrix}\]</div><p>Matriks tersebut memiliki 2 baris, 2 kolom, dan 4 elemen.</p></article>
+<article class="card reveal"><h3>2. Perkalian Matriks</h3><p>Misalkan:</p><div class="formula">\[A=\begin{bmatrix}1&amp;2\\3&amp;4\end{bmatrix},\quad B=\begin{bmatrix}5&amp;6\\7&amp;8\end{bmatrix}\]</div><p>Setiap elemen hasil diperoleh dengan mengalikan baris matriks pertama dengan kolom matriks kedua, lalu menjumlahkan hasilnya.</p><div class="formula">\[AB=\begin{bmatrix}1(5)+2(7)&amp;1(6)+2(8)\\3(5)+4(7)&amp;3(6)+4(8)\end{bmatrix}=\begin{bmatrix}19&amp;22\\43&amp;50\end{bmatrix}\]</div><p>Contohnya, elemen kiri atas adalah \(1\times5+2\times7=19\).</p></article>
+<article class="card reveal"><h3>3. Penerapan: Pengolahan Gambar</h3><p>Gambar hitam putih berukuran \(2\times2\) piksel dapat direpresentasikan sebagai matriks intensitas:</p><div class="formula">\[G=\begin{bmatrix}0&amp;255\\128&amp;200\end{bmatrix}\]</div><ul class="steps"><li>0 menyatakan hitam.</li><li>255 menyatakan putih.</li><li>128 menyatakan abu-abu.</li><li>200 menyatakan abu-abu yang lebih terang.</li></ul><p><b>Proses:</b> kamera mengambil gambar; komputer mengubah piksel menjadi angka; angka disusun sebagai matriks; sistem mengolah matriks; hasilnya membantu pengenalan objek atau perbaikan gambar.</p></article></div></section><section><h2 class="reveal">B. Logika Matematika (Matematika Diskrit)</h2><p class="sub reveal">Logika matematika mempelajari pernyataan benar atau salah dan hubungan ant pernyataan. Dalam TI, logika menjadi dasar pengambilan keputusan dalam program.</p><div class="materi">
+<article class="card reveal"><h3>1. Operasi Logika Dasar</h3><div class="table-wrap"><table class="tt"><thead><tr><th>Operasi</th><th>Simbol</th><th>Makna</th></tr></thead><tbody><tr><td>AND</td><td>\(\land\)</td><td>Keduanya harus benar</td></tr><tr><td>OR</td><td>\(\lor\)</td><td>Salah satu atau keduanya benar</td></tr><tr><td>NOT</td><td>\(\neg\)</td><td>Membalik nilai kebenaran</td></tr></tbody></table></div><p>Jika \(P=\text{Benar}\) dan \(Q=\text{Salah}\), maka:</p><div class="formula">\[P\land Q=\text{Salah},\quad P\lor Q=\text{Benar},\quad\neg P=\text{Salah}\]</div></article>
+<article class="card reveal"><h3>2. Penerapan: Sistem Login</h3><p>Misalkan \(P\) berarti username benar dan \(Q\) berarti password benar. Pengguna hanya dapat masuk jika kedua syarat terpenuhi.</p><div class="formula">\[\text{Login}=P\land Q\]</div><div class="table-wrap"><table class="tt"><thead><tr><th>Username</th><th>Password</th><th>Hasil</th></tr></thead><tbody><tr><td>Benar</td><td>Benar</td><td>Berhasil</td></tr><tr><td>Benar</td><td>Salah</td><td>Gagal</td></tr><tr><td>Salah</td><td>Benar</td><td>Gagal</td></tr><tr><td>Salah</td><td>Salah</td><td>Gagal</td></tr></tbody></table></div><p><b>Proses:</b> pengguna memasukkan data; sistem memeriksa username dan password; operator AND mengevaluasi kedua kondisi; akses diberikan hanya jika keduanya benar.</p></article></div></section><section><h2 class="reveal">C. Statistika</h2><p class="sub reveal">Statistika digunakan untuk mengumpulkan, mengolah, menganalisis, dan menyimpulkan data. Dalam TI, statistika membantu mengubah data aktivitas aplikasi menjadi informasi untuk evaluasi.</p><div class="materi">
+<article class="card reveal"><h3>1. Rata-Rata (Mean)</h3><p>Rata-rata diperoleh dengan membagi jumlah seluruh nilai data dengan banyaknya data.</p><div class="formula">\[\bar{x}=\frac{\sum_{i=1}^{n}x_i}{n}\]</div><ul class="steps"><li>\(\bar{x}\): nilai rata-rata.</li><li>\(\sum_{i=1}^{n}x_i\): jumlah data dari data pertama hingga ke-\(n\).</li><li>\(n\): banyak data.</li></ul></article>
+<article class="card reveal"><h3>2. Contoh Perhitungan</h3><p>Jumlah pengunjung aplikasi selama lima hari adalah 100, 150, 200, 250, dan 300 orang.</p><div class="formula">\[\begin{aligned}\bar{x}&amp;=\frac{100+150+200+250+300}{5}\\&amp;=\frac{1000}{5}=200\end{aligned}\]</div><p>Rata-rata pengunjung adalah 200 orang per hari.</p></article>
+<article class="card reveal"><h3>3. Penerapan dalam TI</h3><p>Statistika dapat digunakan untuk menganalisis jumlah pengguna aplikasi, mengukur performa website, mengetahui kebiasaan pengguna, dan membantu pengambilan keputusan.</p><p><b>Alur:</b> aplikasi mencatat aktivitas harian; data disimpan; sistem menghitung ukuran statistik; hasil ditampilkan dalam tabel atau grafik; pengembang menggunakan informasi untuk mengevaluasi aplikasi.</p></article></div></section><section><h2 class="reveal">D. Probabilitas (Peluang)</h2><p class="sub reveal">Probabilitas mempelajari kemungkinan terjadinya suatu peristiwa. Dalam TI, probabilitas digunakan untuk memperkirakan kemungkinan berdasarkan data.</p><div class="materi">
+<article class="card reveal"><h3>1. Rumus Dasar Probabilitas</h3><div class="formula">\[P(A)=\frac{n(A)}{n(S)}\]</div><ul class="steps"><li>\(P(A)\): peluang kejadian \(A\).</li><li>\(n(A)\): banyak hasil yang mendukung kejadian \(A\).</li><li>\(n(S)\): banyak seluruh anggota ruang sampel \(S\).</li></ul><p>Rumus ini berlaku pada ruang sampel berhingga dengan hasil-hasil yang memiliki peluang sama.</p></article>
+<article class="card reveal"><h3>2. Contoh Perhitungan</h3><p>Sebuah aplikasi memiliki 10 rekomendasi produk. Empat produk sesuai dengan minat pengguna. Dengan asumsi setiap produk memiliki peluang terpilih sama:</p><div class="formula">\[P(A)=\frac{4}{10}=0{,}4=40\\\\%\]</div><p>Peluang terpilihnya produk yang sesuai adalah 40% pada model sederhana tersebut.</p></article>
+<article class="card reveal"><h3>3. Penerapan: Sistem Rekomendasi</h3><p>Sistem mencatat riwayat tontonan; data dianalisis; model memperkirakan kemungkinan minat pada kategori tertentu; konten yang diperkirakan relevan ditampilkan. Probabilitas membantu membuat perkiraan, bukan menjamin pilihan pengguna.</p></article></div></section><section><h2 class="reveal">E. Teori Graf</h2><p class="sub reveal">Teori graf mempelajari hubungan antarobjek. Graf terdiri atas simpul (vertex) dan sisi (edge), dan digunakan untuk memodelkan jaringan komputer, media sosial, serta jalur komunikasi.</p><div class="materi">
+<article class="card reveal"><h3>1. Notasi dan Unsur Graf</h3><div class="formula">\[G=(V,E)\]</div><p>\(V\) adalah himpunan simpul dan \(E\) adalah himpunan sisi. Contoh:</p><div class="formula">\[V=\\\\{A,B,C,D\\\\},\quad E=\\\\{(A,B),(A,C),(B,D),(C,D)\\\\}\]</div><p>Artinya A terhubung dengan B dan C, sedangkan B dan C masing-masing terhubung dengan D.</p></article>
+<article class="card reveal"><h3>2. Penerapan: Jalur Jaringan Komputer</h3><p>Jika komputer A mengirim data ke D, ada dua jalur: A → B → D atau A → C → D. Bobot koneksinya:</p><div class="table-wrap"><table class="tt"><thead><tr><th>Koneksi</th><th>Bobot</th></tr></thead><tbody><tr><td>A ke B</td><td>2</td></tr><tr><td>B ke D</td><td>3</td></tr><tr><td>A ke C</td><td>4</td></tr><tr><td>C ke D</td><td>2</td></tr></tbody></table></div><p>Jalur pertama:</p><div class="formula">\[2+3=5\]</div><p>Jalur kedua:</p><div class="formula">\[4+2=6\]</div><p>Jalur A → B → D memiliki bobot total 5, lebih kecil daripada jalur A → C → D yang berbobot 6. Algoritma Dijkstra merupakan salah satu algoritma pencarian jalur berbobot minimum.</p></article></div></section><section><h2 class="reveal">F. Teori Bilangan dan Kriptografi</h2><p class="sub reveal">Teori bilangan mempelajari bilangan bulat, faktor, kelipatan, dan sifat bilangan. Konsep ini menjadi salah satu dasar matematika dalam kriptografi, yaitu bidang yang mempelajari perlindungan informasi.</p><div class="materi">
+<article class="card reveal"><h3>1. Aritmetika Modulo</h3><p>Operasi modulo menyatakan sisa pembagian suatu bilangan oleh bilangan positif.</p><div class="formula">\[17\bmod5=2\]</div><p>Karena:</p><div class="formula">\[17=3\times5+2\]</div><p>Dalam notasi kongruensi:</p><div class="formula">\[17\equiv5\pmod{12}\]</div><p>Artinya, 17 dan 5 memiliki sisa pembagian yang sama ketika dibagi 12.</p></article>
+<article class="card reveal"><h3>2. Fungsi Kriptografi dalam TI</h3><p>Kriptografi menggunakan konsep matematika untuk membantu menjaga kerahasiaan dan integritas informasi digital. Penerapannya dapat ditemukan pada komunikasi, autentikasi, transaksi digital, dan tanda tangan digital.</p><p><b>Alur umum:</b> informasi diproses melalui mekanisme kriptografi; data dilindungi; penerima yang berwenang melakukan verifikasi atau pemulihan informasi sesuai sistem yang digunakan. Keamanan juga bergantung pada rancangan algoritma, pengelolaan kunci, dan implementasi yang benar.</p></article></div></section><section><h2 class="reveal">G. Kompleksitas Algoritma</h2><p class="sub reveal">Kompleksitas algoritma mengukur bagaimana kebutuhan waktu atau memori berubah ketika ukuran masukan bertambah. Notasi Big-O menggambarkan laju pertumbuhan tersebut.</p><div class="materi">
+<article class="card reveal"><h3>1. Notasi Big-O</h3><div class="formula">\[O(1),\\quad O(\log n),\\quad O(n),\\quad O(n^2)\]</div><ul class="steps"><li>\(O(1)\): kebutuhan waktu relatif konstan.</li><li>\(O(\log n)\): pertumbuhan logaritmik.</li><li>\(O(n)\): pertumbuhan linear terhadap banyak data.</li><li>\(O(n^2)\): pertumbuhan kuadratik.</li></ul></article>
+<article class="card reveal"><h3>2. Contoh: Pencarian Data</h3><p><b>Linear Search</b> memeriksa data satu per satu, dengan kompleksitas waktu \(O(n)\).</p><div class="formula">\[T(n)=O(n)\]</div><p><b>Binary Search</b> membagi ruang pencarian menjadi dua bagian secara berulang. Data harus sudah terurut. Kompleksitas waktunya:</p><div class="formula">\[T(n)=O(\log_2 n)\]</div><p>Untuk \(n=1000\):</p><div class="formula">\[\log_2 1000\approx9{,}97\]</div><p>Nilai ini menunjukkan sekitar 10 tahap pembagian secara ideal. Jumlah pemeriksaan aktual bergantung pada kondisi pencarian.</p></article></div></section><section><h2 class="reveal">H. Matematika dalam Internet of Things (IoT)</h2><p class="sub reveal">Internet of Things (IoT) menghubungkan perangkat fisik dengan internet agar perangkat dapat mengirim, menerima, dan mengolah data. Matematika membantu menganalisis data sensor dan menentukan tindakan.</p><div class="materi">
+<article class="card reveal"><h3>1. Menghitung Rata-Rata Data Sensor</h3><p>Misalnya sensor suhu membaca tiga nilai:</p><div class="formula">\[T_1=28^\circ C,\\quad T_2=30^\circ C,\\quad T_3=32^\circ C\]</div><p>Rata-rata suhu:</p><div class="formula">\[\begin{aligned}\bar T&amp;=\frac{T_1+T_2+T_3}{3}\\&amp;=\frac{28+30+32}{3}=30^\circ C\end{aligned}\]</div></article>
+<article class="card reveal"><h3>2. Penerapan: AC Pintar</h3><p>Aturan sederhana pada sistem pengendali suhu:</p><div class="formula">\[T&gt;30^\circ C\Longrightarrow AC=\text{ON}\]</div><div class="formula">\[T\leq30^\circ C\Longrightarrow AC=\text{OFF}\]</div><p><b>Proses:</b> sensor mengukur suhu; data dikirim ke mikrokontroler; sistem membandingkan suhu dengan batas 30°C; perangkat menjalankan perintah sesuai aturan yang diprogram.</p></article></div></section><section><h2 class="reveal">I. Kesimpulan Hubungan Matematika dengan TI</h2><p class="sub reveal">Setiap cabang matematika memiliki peran berbeda, tetapi saling melengkapi dalam pengembangan teknologi informasi.</p><div class="materi">
+<article class="card reveal"><h3>Ringkasan Materi dan Penerapannya</h3><div class="table-wrap"><table class="tt"><thead><tr><th>Materi</th><th>Fungsi dalam TI</th><th>Contoh</th></tr></thead><tbody><tr><td>Matriks</td><td>Mengolah data numerik</td><td>Pengolahan gambar dan AI</td></tr><tr><td>Logika matematika</td><td>Membuat keputusan</td><td>Sistem login</td></tr><tr><td>Statistika</td><td>Menganalisis data</td><td>Analisis pengunjung aplikasi</td></tr><tr><td>Probabilitas</td><td>Memperkirakan kemungkinan</td><td>Sistem rekomendasi</td></tr><tr><td>Teori graf</td><td>Menganalisis hubungan</td><td>Jaringan komputer</td></tr><tr><td>Teori bilangan</td><td>Mendukung keamanan informasi</td><td>Kriptografi</td></tr><tr><td>Kompleksitas algoritma</td><td>Mengukur efisiensi</td><td>Pencarian data</td></tr><tr><td>Matematika IoT</td><td>Mengolah data sensor</td><td>AC otomatis</td></tr></tbody></table></div></article>
+<article class="card reveal"><h3>Bagaimana Matematika Bekerja dalam Aplikasi Pemesanan Makanan?</h3><ol class="steps"><li><b>Matriks:</b> mengolah gambar makanan dan data numerik.</li><li><b>Logika matematika:</b> memeriksa informasi login.</li><li><b>Statistika:</b> menghitung makanan yang paling banyak dipesan.</li><li><b>Probabilitas:</b> memperkirakan makanan yang mungkin disukai pengguna.</li><li><b>Teori graf:</b> memodelkan jalur pengiriman pesanan.</li><li><b>Teori bilangan:</b> mendukung perlindungan informasi transaksi.</li><li><b>Kompleksitas algoritma:</b> membantu pencarian produk berjalan efisien.</li><li><b>IoT:</b> dapat mengolah data perangkat pintar, misalnya sensor tempat penyimpanan makanan.</li></ol><p>Matematika bukan hanya kumpulan rumus. Matematika menjadi dasar untuk membangun algoritma, mengolah data, mengembangkan kecerdasan buatan, menjaga keamanan informasi, dan menghubungkan perangkat digital.</p></article></div></section><section>
+<h2 class="reveal">Simulasi Interaktif</h2>
+<p class="sub reveal">Masukkan bilangan dan pembagi untuk melihat sisa pembagian (modulo), salah satu konsep teori bilangan yang dibahas pada materi kelompok.</p>
+<div class="card widget reveal" data-widget="modulo">
+<h3>Kalkulator Aritmetika Modulo</h3>
+<p class="hint">Operasi modulo menghasilkan sisa pembagian suatu bilangan oleh bilangan positif.</p>
+<div class="row">
+<div><label>Bilangan (a)</label><input name="a" type="number" value="17"/></div>
+<div><label>Pembagi (m)</label><input min="1" name="m" type="number" value="5"/></div>
+</div>
+<div class="out"></div>
+</div>
+</section>
+<section><h2 class="reveal">Uji Pemahaman</h2><div class="card reveal"><div id="quiz"></div><p id="score"></p></div>
+<script id="quiz-data" type="application/json">
+[
+{"q":"Operator AND bernilai benar jika ...","o":["setidaknya satu kondisi benar","kedua kondisi benar","kedua kondisi salah","kondisi pertama salah"],"a":1},
+{"q":"Vektor dan matriks termasuk kajian ...","o":["aljabar linear","geografi","linguistik","mekanika saja"],"a":0},
+{"q":"Rata-rata dari data 2, 3, 3, 4 adalah ...","o":["2","2,5","3","4"],"a":2},
+{"q":"Nilai probabilitas suatu kejadian berada pada interval ...","o":["−1 sampai 0","0 sampai 1","1 sampai 10","bebas"],"a":1},
+{"q":"Dalam graf, objek atau perangkat biasanya direpresentasikan sebagai ...","o":["simpul","pecahan","eksponen","matriks identitas"],"a":0},
+{"q":"Notasi O(n) menggambarkan pertumbuhan kebutuhan yang ...","o":["konstan","logaritmik","sebanding dengan n","sebanding dengan n²"],"a":2}
+]
+</script></section>
+<section><div class="pager"><a class="btn ghost" href="kelompok4.html">← Kelompok 4</a><a class="btn" href="index.html">Kembali ke Beranda</a></div></section>
+<section class="source-note"><h2>Referensi Pembelajaran</h2><p>Materi utama mengikuti ringkasan yang diberikan berdasarkan artikel “Matematika dalam Teknologi Informasi: Teori Abstrak atau Solusi Nyata?” oleh Muhammad Ilham Ashiddiq Tresnawan, Universitas Internasional Batam, 6 Januari 2026. Contoh perhitungan dan penjelasan disusun sesuai cakupan ringkasan tersebut.</p><p>Sumber utama: artikel Universitas Internasional Batam sebagaimana dicantumkan dalam ringkasan materi kelompok.</p><p><a href="https://chatgpt.com/library/share/libfile_8fe1b879d9c88191a2d9ae84c7456852?account_id=personal" rel="noopener noreferrer" target="_blank">Buka dokumen ringkasan pedoman Kelompok 5 ↗</a></p></section>
+<footer>Dibuat dengan 🩵 oleh Kelompok 1–5 · Tugas Matematika</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

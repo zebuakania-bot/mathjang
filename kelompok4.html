@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelompok 4 — Logika Matematika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+  chtml: { scale: 1.08 }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div id="progress"></div><div id="glow"></div><canvas id="bg"></canvas>
+<nav>
+  <a class="logo" href="index.html">Mat<i>e</i>matika</a>
+  <div class="links">
+    <a href="index.html">Beranda</a>
+    <a href="kelompok1.html">K1</a>
+    <a href="kelompok2.html" class="">K2</a>
+    <a href="kelompok3.html" class="">K3</a>
+    <a href="kelompok4.html" class="active">K4</a>
+    <a href="kelompok5.html" class="">K5</a>
+    <button class="icon-btn" id="themeBtn" aria-label="Ganti tema">🌙</button>
+  </div>
+</nav>
+<header class="page-hero" style="--c:#7bd8b0">
+<p class="crumb"><a href="index.html">Beranda</a> / Kelompok 4</p>
+<div class="sym">∧</div>
+<h1>Logika Matematika</h1>
+<p class="sub">Menyusun pernyataan, menentukan nilai kebenaran, memahami implikasi, dan menarik kesimpulan yang absah.</p>
+<div class="members"><span class="chip">Anggota 1</span><span class="chip">Anggota 2</span><span class="chip">Anggota 3</span></div>
+</header>
+<section><h2 class="reveal">Tujuan Pembelajaran</h2><p class="sub reveal">Materi disusun mengikuti Modul 1 Logika Matematika Universitas Terbuka, yang membahas pernyataan, negasi, pernyataan majemuk, implikasi, biimplikasi, tautologi, dan argumen.</p><div class="materi">
+<article class="card reveal"><h3>Kemampuan yang akan dipelajari</h3>
+<ol class="steps">
+<li>Membedakan pernyataan dan kalimat yang bukan pernyataan.</li>
+<li>Menentukan negasi suatu pernyataan.</li>
+<li>Menentukan nilai kebenaran konjungsi dan disjungsi.</li>
+<li>Memahami implikasi, biimplikasi, konvers, invers, dan kontraposisi.</li>
+<li>Menggunakan tabel kebenaran untuk memeriksa ekuivalensi dan tautologi.</li>
+<li>Menentukan keabsahan argumen dan menarik kesimpulan dari premis.</li>
+</ol>
+</article>
+
+</div></section>
+<section><h2 class="reveal">A. Pernyataan dan Nilai Kebenaran</h2><p class="sub reveal">Dasar logika matematika adalah pernyataan, yaitu kalimat yang dapat dinilai benar atau salah.</p><div class="materi">
+<article class="card reveal"><h3>1. Pengertian Pernyataan</h3>
+<p><b>Logika matematika</b> mempelajari prinsip penalaran dan penarikan kesimpulan yang absah. Dalam logika, pernyataan adalah kalimat deklaratif yang mempunyai tepat satu nilai kebenaran: benar (B) atau salah (S).</p>
+<p>Contoh:</p><ul class="steps"><li>“7 adalah bilangan prima” merupakan pernyataan bernilai benar.</li><li>“12 kurang dari 8” merupakan pernyataan bernilai salah.</li><li>“Tutuplah pintu itu!” bukan pernyataan karena merupakan kalimat perintah.</li><li>“Apakah hari ini hujan?” bukan pernyataan karena merupakan kalimat tanya.</li></ul>
+<p>Kalimat tanya, perintah, seruan, dan harapan tidak dapat langsung dinilai benar atau salah, sehingga bukan pernyataan dalam pembahasan ini.</p>
+</article>
+
+<article class="card reveal"><h3>2. Lambang Pernyataan</h3>
+<p>Pernyataan biasanya dilambangkan dengan huruf kecil, misalnya \(p\), \(q\), atau \(r\). Nilai kebenaran dinyatakan dengan B untuk benar dan S untuk salah.</p>
+<div class="formula">\[
+p:\; 7\text{ adalah bilangan prima}\qquad\text{(B)}
+\]</div><div class="formula">\[
+q:\; 9\text{ adalah bilangan prima}\qquad\text{(S)}
+\]</div><p>Simbol tersebut mempermudah penulisan dan pengolahan pernyataan majemuk.</p>
+</article>
+
+<article class="card reveal"><h3>3. Negasi atau Ingkaran</h3>
+<p>Negasi adalah pernyataan yang menyangkal pernyataan semula. Negasi dari \(p\) ditulis \(\neg p\) atau \(\sim p\). Jika pernyataan awal benar, negasinya salah; jika pernyataan awal salah, negasinya benar.</p>
+<div class="formula">\[
+\begin{array}{c|c}p&\neg p\\\hline B&S\\S&B\end{array}
+\]</div><p>Negasi bukan sekadar mengganti kata dengan lawan katanya; negasi harus membuat nilai kebenarannya selalu berlawanan.</p>
+<details><summary>Contoh soal</summary>
+<p>Pernyataan: “Semua peserta hadir.” Negasinya adalah “Tidak benar bahwa semua peserta hadir,” yang dapat dinyatakan lebih ringkas menjadi “Ada peserta yang tidak hadir.”</p>
+<p>Negasi dari pernyataan matematika \(x>5\) adalah \(x\leq5\), bukan hanya \(x<5\), karena nilai \(x=5\) juga harus tercakup.</p>
+</details>
+
+</article>
+
+</div></section>
+<section><h2 class="reveal">B. Pernyataan Majemuk</h2><p class="sub reveal">Pernyataan majemuk dibentuk dengan menggabungkan pernyataan-pernyataan sederhana menggunakan kata penghubung logika.</p><div class="materi">
+<article class="card reveal"><h3>1. Konjungsi (DAN)</h3>
+<p>Konjungsi dua pernyataan \(p\) dan \(q\) ditulis \(p\land q\), dibaca “p dan q”. Konjungsi bernilai benar hanya jika kedua pernyataan penyusunnya benar.</p>
+<div class="formula">\[
+\begin{array}{c|c|c}p&q&p\land q\\\hline B&B&B\\B&S&S\\S&B&S\\S&S&S\end{array}
+\]</div><p>Jika salah satu atau kedua pernyataan salah, konjungsinya bernilai salah.</p>
+<details><summary>Contoh soal</summary>
+<p>Misalkan \(p\): “4 adalah bilangan genap” (B), dan \(q\): “9 adalah bilangan prima” (S).</p>
+<div class="formula">\[
+p\land q=B\land S=S
+\]</div><p>Jadi, pernyataan “4 genap dan 9 prima” bernilai salah.</p>
+</details>
+
+</article>
+
+<article class="card reveal"><h3>2. Disjungsi (ATAU)</h3>
+<p>Disjungsi inklusif ditulis \(p\lor q\), dibaca “p atau q”. Disjungsi bernilai salah hanya jika kedua pernyataan penyusunnya salah. Dalam logika matematika, “atau” pada simbol \(\lor\) umumnya bersifat inklusif: salah satu benar atau keduanya benar.</p>
+<div class="formula">\[
+\begin{array}{c|c|c}p&q&p\lor q\\\hline B&B&B\\B&S&B\\S&B&B\\S&S&S\end{array}
+\]</div><p>Perlu dibedakan dari “atau eksklusif” dalam konteks tertentu, yang mensyaratkan tepat satu pernyataan benar.</p>
+<details><summary>Contoh soal</summary>
+<p>Jika \(p=B\) dan \(q=S\), maka:</p>
+<div class="formula">\[
+p\lor q=B\lor S=B
+\]</div><p>Disjungsi bernilai benar karena setidaknya satu pernyataan benar.</p>
+</details>
+
+</article>
+
+<article class="card reveal"><h3>3. Negasi Konjungsi dan Disjungsi (Hukum De Morgan)</h3>
+<p>Negasi dari konjungsi dan disjungsi dapat diubah menggunakan hukum De Morgan. Hukum ini menunjukkan bahwa negasi mengubah “dan” menjadi “atau”, atau sebaliknya, sekaligus menegasikan setiap pernyataan.</p>
+<div class="formula">\[
+\neg(p\land q)\equiv(\neg p\lor\neg q)
+\]</div><div class="formula">\[
+\neg(p\lor q)\equiv(\neg p\land\neg q)
+\]</div><p>Tanda \(\equiv\) menyatakan ekuivalensi logis: kedua bentuk mempunyai nilai kebenaran yang sama untuk semua kemungkinan nilai \(p\) dan \(q\).</p>
+</article>
+
+</div></section>
+<section><h2 class="reveal">C. Implikasi dan Biimplikasi</h2><p class="sub reveal">Implikasi menyatakan hubungan “jika ... maka ...”, sedangkan biimplikasi menyatakan hubungan “jika dan hanya jika”.</p><div class="materi">
+<article class="card reveal"><h3>1. Implikasi</h3>
+<p>Implikasi ditulis \(p\Rightarrow q\) atau \(p\to q\), dibaca “jika p maka q”. Pernyataan \(p\) disebut pendahulu (anteseden), sedangkan \(q\) disebut pengikut (konsekuen).</p>
+<p>Implikasi hanya bernilai salah ketika pendahulunya benar tetapi pengikutnya salah. Pada tiga kemungkinan lainnya, implikasi bernilai benar.</p>
+<div class="formula">\[
+\begin{array}{c|c|c}p&q&p\Rightarrow q\\\hline B&B&B\\B&S&S\\S&B&B\\S&S&B\end{array}
+\]</div><div class="formula">\[
+p\Rightarrow q\equiv\neg p\lor q
+\]</div><details><summary>Contoh soal</summary>
+<p>Misalkan \(p\): “8 adalah bilangan genap” (B), dan \(q\): “8 adalah bilangan prima” (S).</p>
+<div class="formula">\[
+p\Rightarrow q=B\Rightarrow S=S
+\]</div><p>Implikasi bernilai salah karena pendahulu benar dan pengikut salah.</p>
+</details>
+
+</article>
+
+<article class="card reveal"><h3>2. Negasi Implikasi</h3>
+<p>Negasi implikasi bukanlah implikasi yang kedua bagiannya sama-sama dinegasikan. Negasi yang tepat adalah konjungsi antara pendahulu dan negasi pengikut.</p>
+<div class="formula">\[
+\boxed{\neg(p\Rightarrow q)\equiv p\land\neg q}
+\]</div><p>Dengan kata lain, “tidak benar bahwa jika p maka q” berarti p benar, tetapi q salah.</p>
+</article>
+
+<article class="card reveal"><h3>3. Konvers, Invers, dan Kontraposisi</h3>
+<p>Dari implikasi \(p\Rightarrow q\), dapat dibentuk tiga pernyataan lain dengan mengubah urutan atau menegasikan bagian-bagiannya.</p>
+<div class="table-wrap"><table class="tt"><thead><tr><th>Bentuk</th><th>Notasi</th></tr></thead><tbody>
+<tr><td>Implikasi</td><td>\(p\Rightarrow q\)</td></tr><tr><td>Konvers</td><td>\(q\Rightarrow p\)</td></tr><tr><td>Invers</td><td>\(\neg p\Rightarrow\neg q\)</td></tr><tr><td>Kontraposisi</td><td>\(\neg q\Rightarrow\neg p\)</td></tr></tbody></table></div>
+<p>Implikasi selalu ekuivalen dengan kontraposisinya. Konvers dan invers saling ekuivalen, tetapi tidak selalu ekuivalen dengan implikasi awal.</p>
+<div class="formula">\[
+p\Rightarrow q\equiv\neg q\Rightarrow\neg p
+\]</div><details><summary>Contoh soal</summary>
+<p>Implikasi: “Jika seseorang lulus ujian, maka ia memperoleh sertifikat.”</p>
+<ul class="steps"><li><b>Konvers:</b> Jika memperoleh sertifikat, maka lulus ujian.</li><li><b>Invers:</b> Jika tidak lulus ujian, maka tidak memperoleh sertifikat.</li><li><b>Kontraposisi:</b> Jika tidak memperoleh sertifikat, maka tidak lulus ujian.</li></ul>
+<p>Yang pasti ekuivalen secara logis dengan implikasi awal adalah kontraposisinya.</p>
+</details>
+
+</article>
+
+<article class="card reveal"><h3>4. Biimplikasi</h3>
+<p>Biimplikasi ditulis \(p\Leftrightarrow q\), dibaca “p jika dan hanya jika q”. Biimplikasi bernilai benar jika kedua pernyataan memiliki nilai kebenaran yang sama, yaitu keduanya benar atau keduanya salah.</p>
+<div class="formula">\[
+\begin{array}{c|c|c}p&q&p\Leftrightarrow q\\\hline B&B&B\\B&S&S\\S&B&S\\S&S&B\end{array}
+\]</div><div class="formula">\[
+p\Leftrightarrow q\equiv(p\Rightarrow q)\land(q\Rightarrow p)
+\]</div><p>Jadi, biimplikasi merupakan gabungan dua implikasi yang arahnya saling berlawanan.</p>
+</article>
+
+</div></section>
+<section><h2 class="reveal">D. Tautologi dan Argumen</h2><p class="sub reveal">Tabel kebenaran dapat digunakan untuk memeriksa apakah suatu pernyataan majemuk selalu benar dan apakah kesimpulan mengikuti premis-premisnya.</p><div class="materi">
+<article class="card reveal"><h3>1. Tautologi</h3>
+<p>Tautologi adalah pernyataan majemuk yang selalu bernilai benar untuk setiap kemungkinan nilai kebenaran pernyataan penyusunnya.</p>
+<div class="formula">\[
+p\lor\neg p\equiv B
+\]</div><p>Jika \(p\) benar, maka \(p\lor\neg p\) benar. Jika \(p\) salah, maka \(\neg p\) benar. Karena selalu benar, bentuk tersebut merupakan tautologi.</p>
+</article>
+
+<article class="card reveal"><h3>2. Pengertian Argumen</h3>
+<p>Argumen adalah susunan beberapa premis yang digunakan untuk memperoleh suatu kesimpulan. Premis merupakan pernyataan yang diasumsikan benar dalam proses penalaran.</p>
+<p>Argumen disebut absah apabila kesimpulan mengikuti premis-premisnya secara logis. Keabsahan argumen berbeda dari kebenaran faktual isi kalimatnya.</p>
+</article>
+
+<article class="card reveal"><h3>3. Bentuk-Bentuk Argumen Absah</h3>
+<p>Modul menjelaskan empat pola penting untuk menyusun argumen yang absah.</p>
+<p><b>Modus ponens</b></p>
+<div class="formula">\[
+\begin{array}{l}p\Rightarrow q\\p\\\hline\therefore q\end{array}
+\]</div><p><b>Modus tollens</b></p>
+<div class="formula">\[
+\begin{array}{l}p\Rightarrow q\\\neg q\\\hline\therefore\neg p\end{array}
+\]</div><p><b>Modus tollendo ponens</b></p>
+<div class="formula">\[
+\begin{array}{l}p\lor q\\\neg p\\\hline\therefore q\end{array}
+\]</div><p><b>Silogisme</b></p>
+<div class="formula">\[
+\begin{array}{l}p\Rightarrow q\\q\Rightarrow r\\\hline\therefore p\Rightarrow r\end{array}
+\]</div><p>Setiap pola tersebut merupakan bentuk penarikan kesimpulan yang absah apabila premis-premisnya diterima.</p>
+</article>
+
+<article class="card reveal"><h3>4. Contoh Menentukan Keabsahan Argumen</h3>
+<p>Premis 1: Jika Siti belajar, maka Siti lulus ujian. Premis 2: Siti belajar. Kesimpulan: Siti lulus ujian.</p>
+<p>Misalkan \(p\): Siti belajar dan \(q\): Siti lulus ujian.</p>
+<div class="formula">\[
+\begin{array}{l}p\Rightarrow q\quad\text{(premis 1)}\\p\quad\text{(premis 2)}\\\hline\therefore q\quad\text{(kesimpulan)}\end{array}
+\]</div><p>Bentuk ini merupakan modus ponens. Karena kesimpulan diperoleh dari pola argumen yang absah, penalarannya valid.</p>
+</article>
+
+</div></section>
+<section><h2 class="reveal">E. Ringkasan Simbol Logika</h2><p class="sub reveal">Simbol berikut digunakan untuk menyatakan hubungan antarpernyataan.</p><div class="materi">
+<article class="card reveal"><h3>Konektif dan Ekuivalensi</h3>
+<div class="formula">\[
+\neg p\quad\text{negasi}
+\]</div><div class="formula">\[
+p\land q\quad\text{konjungsi}
+\]</div><div class="formula">\[
+p\lor q\quad\text{disjungsi}
+\]</div><div class="formula">\[
+p\Rightarrow q\quad\text{implikasi}
+\]</div><div class="formula">\[
+p\Leftrightarrow q\quad\text{biimplikasi}
+\]</div><div class="formula">\[
+\neg(p\land q)\equiv\neg p\lor\neg q
+\]</div><div class="formula">\[
+\neg(p\lor q)\equiv\neg p\land\neg q
+\]</div>
+</article>
+
+<article class="card reveal"><h3>Hubungan Penting</h3>
+<div class="formula">\[
+\neg(p\Rightarrow q)\equiv p\land\neg q
+\]</div><div class="formula">\[
+p\Rightarrow q\equiv\neg q\Rightarrow\neg p
+\]</div><div class="formula">\[
+p\Leftrightarrow q\equiv(p\Rightarrow q)\land(q\Rightarrow p)
+\]</div>
+</article>
+
+</div></section>
+<section><h2 class="reveal">Simulasi Interaktif</h2><p class="sub reveal">Pilih bentuk pernyataan atau tulis ekspresi sendiri untuk menghasilkan tabel kebenaran.</p>
+<div class="card widget reveal" data-widget="logic"><h3>Pembuat Tabel Kebenaran</h3><p class="hint">Gunakan p, q, r, s dan simbol ! (negasi), &amp; (dan), | (atau), &gt; (implikasi), = (biimplikasi), serta tanda kurung.</p><label>Contoh ekspresi</label><select></select><label>Ekspresi logika</label><input type="text" value="(p > q) & p"><div class="out"></div></div></section>
+<section><h2 class="reveal">Uji Pemahaman</h2><div class="card reveal"><div id="quiz"></div><p id="score"></p></div>
+<script type="application/json" id="quiz-data">
+[
+{"q":"Kalimat yang mempunyai nilai benar atau salah disebut ...","o":["kalimat tanya","pernyataan","kalimat perintah","harapan"],"a":1},
+{"q":"Negasi dari p bernilai benar jika ...","o":["p benar","p salah","p dan q benar","p dan q salah"],"a":1},
+{"q":"Konjungsi p ∧ q bernilai benar jika ...","o":["p benar dan q benar","salah satu benar","keduanya salah","p benar dan q salah"],"a":0},
+{"q":"Implikasi p → q bernilai salah ketika ...","o":["p B, q B","p B, q S","p S, q B","p S, q S"],"a":1},
+{"q":"Kontraposisi dari p → q adalah ...","o":["q → p","¬p → ¬q","¬q → ¬p","p ↔ q"],"a":2},
+{"q":"Pola argumen p → q, p, maka q disebut ...","o":["modus tollens","modus ponens","konvers","invers"],"a":1}
+]
+</script></section>
+<section><div class="pager"><a class="btn ghost" href="kelompok3.html">← Kelompok 3</a><a class="btn" href="kelompok5.html">Kelompok 5 →</a></div></section>
+<section class="source-note"><h2>Referensi Pembelajaran</h2><p>Materi mengacu pada Modul 1 “Logika Matematika” karya Drs. Sukirman, M.Pd., Universitas Terbuka, yang membahas pernyataan, negasi, konjungsi, disjungsi, implikasi, biimplikasi, tautologi, dan argumen.</p><p><a href="https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/PDGK410802-M1.pdf" target="_blank" rel="noopener noreferrer">Buka modul sumber ↗</a></p></section>
+
+<footer>Dibuat dengan 🩵 oleh Kelompok 1–5 · Tugas Matematika</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

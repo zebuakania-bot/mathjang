@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelompok 1 — Barisan dan Deret</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<!-- MathJax merender persamaan LaTeX menjadi notasi matematika yang rapi. -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {
+    skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+  },
+  chtml: { scale: 1.05 }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+
+<body>
+<div id="progress"></div>
+<div id="glow"></div>
+<canvas id="bg"></canvas>
+
+<nav>
+  <a class="logo" href="index.html">Mat<i>e</i>matika</a>
+  <div class="links">
+    <a href="index.html">Beranda</a>
+    <a href="kelompok1.html" class="active">K1</a>
+    <a href="kelompok2.html">K2</a>
+    <a href="kelompok3.html">K3</a>
+    <a href="kelompok4.html">K4</a>
+    <a href="kelompok5.html">K5</a>
+    <button class="icon-btn" id="themeBtn" aria-label="Ganti tema">🌙</button>
+  </div>
+</nav>
+
+<header class="page-hero" style="--c:#4cc3d9">
+  <p class="crumb"><a href="index.html">Beranda</a> / Kelompok 1</p>
+  <div class="sym">U<sub>n</sub></div>
+  <h1>Barisan dan Deret</h1>
+  <p class="sub">Memahami pola bilangan, barisan aritmetika dan geometri, serta cara menentukan jumlah suku-sukunya secara sistematis.</p>
+  <div class="members">
+    <span class="chip">Anggota 1</span>
+    <span class="chip">Anggota 2</span>
+    <span class="chip">Anggota 3</span>
+  </div>
+</header>
+
+<section>
+  <h2 class="reveal">Tujuan Pembelajaran</h2>
+  <p class="sub reveal">Setelah mempelajari materi ini, peserta didik diharapkan mampu:</p>
+  <div class="materi">
+    <div class="card reveal">
+      <ol class="steps">
+        <li>Menjelaskan perbedaan barisan dan deret.</li>
+        <li>Mengidentifikasi barisan aritmetika berdasarkan beda tetap.</li>
+        <li>Menentukan suku ke-\(n\) pada barisan aritmetika dan geometri.</li>
+        <li>Menghitung jumlah \(n\) suku pertama deret aritmetika dan geometri.</li>
+        <li>Menjelaskan syarat dan menghitung jumlah deret geometri tak hingga.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">A. Konsep Dasar Barisan dan Deret</h2>
+  <p class="sub reveal">Dua konsep ini saling berkaitan, tetapi memiliki pengertian dan cara penulisan yang berbeda.</p>
+
+  <div class="materi">
+    <article class="card reveal">
+      <h3>1. Barisan Bilangan</h3>
+      <p>Barisan bilangan adalah susunan bilangan yang ditulis secara berurutan berdasarkan pola atau aturan tertentu. Setiap bilangan pada barisan disebut <b>suku</b>. Suku pertama dilambangkan dengan \(a\), sedangkan suku ke-\(n\) dilambangkan dengan \(U_n\).</p>
+      <div class="formula">
+        \[
+        U_1,\ U_2,\ U_3,\ U_4,\ \ldots,\ U_n
+        \]
+      </div>
+      <p>Contoh barisan:</p>
+      <div class="formula">
+        \[
+        2,\ 4,\ 6,\ 8,\ 10,\ \ldots
+        \]
+      </div>
+      <p>Barisan tersebut bertambah 2 pada setiap suku. Dengan demikian, pola pertambahannya tetap.</p>
+    </article>
+
+    <article class="card reveal">
+      <h3>2. Deret Bilangan</h3>
+      <p>Deret adalah hasil penjumlahan suku-suku yang terdapat pada suatu barisan. Jika barisannya \(U_1,U_2,U_3,\ldots,U_n\), maka deretnya ditulis dengan menjumlahkan suku-suku tersebut.</p>
+      <div class="formula">
+        \[
+        S_n=U_1+U_2+U_3+\cdots+U_n
+        \]
+      </div>
+      <p>Contoh: barisan \(2,4,6,8\) membentuk deret berikut.</p>
+      <div class="formula">
+        \[
+        S_4=2+4+6+8=20
+        \]
+      </div>
+      <p><b>Perbedaan penting:</b> barisan menunjukkan urutan bilangan, sedangkan deret menunjukkan jumlah dari bilangan-bilangan dalam urutan tersebut.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">B. Barisan Aritmetika</h2>
+  <p class="sub reveal">Barisan aritmetika dikenali dari selisih yang selalu sama antara dua suku berurutan.</p>
+
+  <div class="materi">
+    <article class="card reveal">
+      <h3>1. Pengertian dan Ciri Barisan Aritmetika</h3>
+      <p>Barisan aritmetika adalah barisan bilangan yang memiliki beda atau selisih tetap antara satu suku dan suku berikutnya. Beda dilambangkan dengan huruf \(b\).</p>
+      <p>Misalnya:</p>
+      <div class="formula">
+        \[
+        5,\ 8,\ 11,\ 14,\ 17,\ \ldots
+        \]
+      </div>
+      <p>Selisih setiap dua suku berurutan adalah:</p>
+      <div class="formula">
+        \[
+        \begin{aligned}
+        8-5&=3\\
+        11-8&=3\\
+        14-11&=3
+        \end{aligned}
+        \]
+      </div>
+      <p>Karena selisihnya selalu 3, barisan tersebut merupakan barisan aritmetika dengan \(a=5\) dan \(b=3\).</p>
+      <h3>Rumus beda</h3>
+      <div class="formula">
+        \[
+        b=U_n-U_{n-1}
+        \]
+      </div>
+      <p>Artinya, beda diperoleh dengan mengurangi suatu suku dengan suku tepat sebelumnya.</p>
+    </article>
+
+    <article class="card reveal">
+      <h3>2. Rumus Suku ke-\(n\)</h3>
+      <p>Untuk menentukan suku pada urutan tertentu tanpa menuliskan seluruh suku sebelumnya, digunakan rumus suku ke-\(n\). Rumus ini berasal dari penambahan beda secara berulang, mulai dari suku pertama.</p>
+      <div class="formula">
+        \[
+        \boxed{U_n=a+(n-1)b}
+        \]
+      </div>
+      <p><b>Keterangan simbol:</b></p>
+      <ul class="steps">
+        <li>\(U_n\) = suku ke-\(n\)</li>
+        <li>\(a\) = suku pertama</li>
+        <li>\(n\) = nomor atau urutan suku</li>
+        <li>\(b\) = beda atau selisih tetap</li>
+      </ul>
+      <details>
+        <summary>Contoh soal dan pembahasan</summary>
+        <p>Diketahui barisan \(5,8,11,14,\ldots\). Tentukan suku ke-12.</p>
+        <p><b>Diketahui:</b> \(a=5\), \(b=3\), dan \(n=12\).</p>
+        <p><b>Gunakan rumus:</b></p>
+        <div class="formula">
+          \[
+          \begin{aligned}
+          U_n&=a+(n-1)b\\
+          U_{12}&=5+(12-1)(3)\\
+          &=5+11(3)\\
+          &=5+33\\
+          &=38
+          \end{aligned}
+          \]
+        </div>
+        <p>Jadi, suku ke-12 adalah <b>38</b>.</p>
+      </details>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">C. Barisan Geometri</h2>
+  <p class="sub reveal">Berbeda dari aritmetika, barisan geometri memiliki perbandingan atau rasio yang tetap.</p>
+
+  <div class="materi">
+    <article class="card reveal">
+      <h3>1. Pengertian dan Ciri Barisan Geometri</h3>
+      <p>Barisan geometri adalah barisan bilangan yang perbandingan antara dua suku berurutan selalu tetap. Perbandingan tetap tersebut disebut <b>rasio</b> dan dilambangkan dengan \(r\).</p>
+      <p>Contoh:</p>
+      <div class="formula">
+        \[
+        2,\ 6,\ 18,\ 54,\ 162,\ \ldots
+        \]
+      </div>
+      <p>Rasio diperoleh dengan membagi suatu suku dengan suku sebelumnya.</p>
+      <div class="formula">
+        \[
+        \frac{6}{2}=3,\qquad
+        \frac{18}{6}=3,\qquad
+        \frac{54}{18}=3
+        \]
+      </div>
+      <p>Karena hasil perbandingannya tetap, barisan tersebut merupakan barisan geometri dengan \(a=2\) dan \(r=3\).</p>
+      <h3>Rumus rasio</h3>
+      <div class="formula">
+        \[
+        r=\frac{U_n}{U_{n-1}},\qquad U_{n-1}\ne0
+        \]
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <h3>2. Rumus Suku ke-\(n\) Barisan Geometri</h3>
+      <p>Setiap suku geometri diperoleh dengan mengalikan suku sebelumnya dengan rasio yang sama. Karena perkalian tersebut berlangsung berulang, rumus suku ke-\(n\) menggunakan perpangkatan rasio.</p>
+      <div class="formula">
+        \[
+        \boxed{U_n=a\,r^{\,n-1}}
+        \]
+      </div>
+      <p><b>Keterangan simbol:</b></p>
+      <ul class="steps">
+        <li>\(U_n\) = suku ke-\(n\)</li>
+        <li>\(a\) = suku pertama</li>
+        <li>\(r\) = rasio</li>
+        <li>\(n\) = nomor atau urutan suku</li>
+      </ul>
+      <details>
+        <summary>Contoh soal dan pembahasan</summary>
+        <p>Diketahui barisan \(2,6,18,54,\ldots\). Tentukan suku ke-6.</p>
+        <p><b>Diketahui:</b> \(a=2\), \(r=3\), dan \(n=6\).</p>
+        <div class="formula">
+          \[
+          \begin{aligned}
+          U_n&=a\,r^{n-1}\\
+          U_6&=2(3)^{6-1}\\
+          &=2(3^5)\\
+          &=2(243)\\
+          &=486
+          \end{aligned}
+          \]
+        </div>
+        <p>Jadi, suku ke-6 adalah <b>486</b>.</p>
+      </details>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">D. Deret Aritmetika</h2>
+  <p class="sub reveal">Deret aritmetika merupakan penjumlahan suku-suku dari barisan aritmetika.</p>
+
+  <div class="materi">
+    <article class="card reveal">
+      <h3>1. Pengertian Deret Aritmetika</h3>
+      <p>Jika suku-suku suatu barisan aritmetika dijumlahkan, hasilnya disebut deret aritmetika. Karena suku-sukunya memiliki beda tetap, jumlahnya dapat dihitung dengan rumus khusus.</p>
+      <div class="formula">
+        \[
+        a+(a+b)+(a+2b)+\cdots+U_n
+        \]
+      </div>
+      <p>Jumlah \(n\) suku pertama dilambangkan dengan \(S_n\). Rumusnya dapat ditulis dalam dua bentuk yang setara:</p>
+      <div class="formula">
+        \[
+        \boxed{S_n=\frac{n}{2}(a+U_n)}
+        \]
+        \[
+        \boxed{S_n=\frac{n}{2}\left(2a+(n-1)b\right)}
+        \]
+      </div>
+      <p>Bentuk pertama menggunakan suku pertama dan suku ke-\(n\), sedangkan bentuk kedua menggunakan suku pertama dan beda.</p>
+      <p><b>Keterangan:</b> \(S_n\) adalah jumlah \(n\) suku pertama, \(a\) suku pertama, \(U_n\) suku ke-\(n\), \(b\) beda, dan \(n\) banyaknya suku.</p>
+    </article>
+
+    <article class="card reveal">
+      <h3>2. Mengapa Rumusnya Menggunakan Setengah?</h3>
+      <p>Rumus deret aritmetika dapat dipahami dengan memasangkan suku dari depan dan belakang. Setiap pasangan memiliki jumlah yang sama, yaitu \(a+U_n\). Banyak pasangan setara dengan setengah dari banyak suku jika seluruh pasangan dihitung secara simetris.</p>
+      <div class="formula">
+        \[
+        \begin{aligned}
+        S_n&=U_1+U_2+\cdots+U_n\\
+        S_n&=U_n+U_{n-1}+\cdots+U_1\\
+        2S_n&=n(a+U_n)
+        \end{aligned}
+        \]
+      </div>
+      <p>Dengan membagi kedua ruas dengan 2, diperoleh:</p>
+      <div class="formula">
+        \[
+        S_n=\frac{n}{2}(a+U_n)
+        \]
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <h3>3. Contoh Soal Deret Aritmetika</h3>
+      <p>Tentukan jumlah 10 suku pertama dari deret berikut:</p>
+      <div class="formula">
+        \[
+        3+7+11+15+\cdots
+        \]
+      </div>
+      <p><b>Langkah 1 — Tentukan informasi yang diketahui.</b></p>
+      <div class="formula">
+        \[
+        a=3,\qquad b=4,\qquad n=10
+        \]
+      </div>
+      <p><b>Langkah 2 — Gunakan rumus jumlah deret aritmetika.</b></p>
+      <div class="formula">
+        \[
+        \begin{aligned}
+        S_n&=\frac{n}{2}\left(2a+(n-1)b\right)\\
+        S_{10}&=\frac{10}{2}\left(2(3)+(10-1)(4)\right)\\
+        &=5(6+36)\\
+        &=5(42)\\
+        &=210
+        \end{aligned}
+        \]
+      </div>
+      <p>Jadi, jumlah 10 suku pertama adalah <b>210</b>.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">E. Deret Geometri</h2>
+  <p class="sub reveal">Deret geometri adalah penjumlahan suku-suku dari barisan geometri yang memiliki rasio tetap.</p>
+
+  <div class="materi">
+    <article class="card reveal">
+      <h3>1. Pengertian Deret Geometri</h3>
+      <p>Deret geometri terbentuk ketika suku-suku pada barisan geometri dijumlahkan. Contohnya, barisan \(2,6,18,54\) membentuk deret berikut:</p>
+      <div class="formula">
+        \[
+        2+6+18+54
+        \]
+      </div>
+      <p>Jumlah \(n\) suku pertama dilambangkan dengan \(S_n\). Untuk \(r\ne1\), rumus deret geometri dapat ditulis dalam dua bentuk yang nilainya sama:</p>
+      <div class="formula">
+        \[
+        \boxed{S_n=\frac{a(r^n-1)}{r-1}}
+        \]
+        <p style="margin:.35rem 0">atau</p>
+        \[
+        \boxed{S_n=\frac{a(1-r^n)}{1-r}},\qquad r\ne1
+        \]
+      </div>
+      <p>Kedua bentuk tersebut setara karena pembilang dan penyebut pada bentuk pertama dapat dikalikan dengan \(-1\) untuk menghasilkan bentuk kedua. Pilih bentuk yang paling nyaman digunakan, dengan tetap memperhatikan syarat \(r\ne1\).</p>
+      <p><b>Keterangan:</b> \(S_n\) = jumlah \(n\) suku pertama, \(a\) = suku pertama, \(r\) = rasio, dan \(n\) = banyaknya suku.</p>
+    </article>
+
+    <article class="card reveal">
+      <h3>2. Contoh Soal Deret Geometri</h3>
+      <p>Hitung jumlah empat suku pertama dari deret:</p>
+      <div class="formula">
+        \[
+        2+6+18+54+\cdots
+        \]
+      </div>
+      <p><b>Langkah 1 — Tentukan nilai yang diketahui.</b></p>
+      <div class="formula">
+        \[
+        a=2,\qquad r=3,\qquad n=4
+        \]
+      </div>
+      <p><b>Langkah 2 — Substitusikan ke rumus.</b></p>
+      <div class="formula">
+        \[
+        \begin{aligned}
+        S_n&=\frac{a(r^n-1)}{r-1}\\
+        S_4&=\frac{2(3^4-1)}{3-1}\\
+        &=\frac{2(81-1)}{2}\\
+        &=\frac{160}{2}\\
+        &=80
+        \end{aligned}
+        \]
+      </div>
+      <p><b>Pemeriksaan:</b> \(2+6+18+54=80\). Jadi, jumlah empat suku pertama adalah <b>80</b>.</p>
+    </article>
+
+    <article class="card reveal">
+      <h3>3. Kasus Khusus ketika Rasio Sama dengan 1</h3>
+      <p>Rumus pecahan deret geometri mensyaratkan \(r\ne1\), karena penyebutnya akan bernilai nol jika \(r=1\). Jika \(r=1\), semua suku sama dengan \(a\), sehingga jumlahnya adalah:</p>
+      <div class="formula">
+        \[
+        \boxed{S_n=na,\qquad r=1}
+        \]
+      </div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">F. Deret Geometri Tak Hingga</h2>
+  <p class="sub reveal">Deret ini memiliki jumlah suku yang tidak terbatas. Jumlahnya dapat mendekati suatu nilai tertentu apabila rasionya memenuhi syarat tertentu.</p>
+
+  <div class="materi">
+    <article class="card reveal">
+      <h3>1. Pengertian dan Syarat</h3>
+      <p>Deret geometri tak hingga adalah penjumlahan suku-suku barisan geometri yang berlangsung tanpa batas. Deret ini memiliki jumlah hingga atau konvergen jika nilai mutlak rasionya kurang dari 1.</p>
+      <div class="formula">
+        \[
+        \boxed{|r|<1}
+        \]
+      </div>
+      <p>Jika syarat tersebut terpenuhi, jumlah deret geometri tak hingga adalah:</p>
+      <div class="formula">
+        \[
+        \boxed{S_{\infty}=\frac{a}{1-r}}
+        \qquad \text{dengan } |r|<1
+        \]
+      </div>
+      <p>Jika \(|r|\ge1\), deret tidak memiliki jumlah hingga berdasarkan rumus tersebut.</p>
+    </article>
+
+    <article class="card reveal">
+      <h3>2. Contoh Soal Deret Geometri Tak Hingga</h3>
+      <p>Tentukan jumlah deret berikut:</p>
+      <div class="formula">
+        \[
+        6+2+\frac{2}{3}+\frac{2}{9}+\cdots
+        \]
+      </div>
+      <p><b>Langkah 1 — Tentukan suku pertama dan rasio.</b></p>
+      <div class="formula">
+        \[
+        a=6,\qquad r=\frac{2}{6}=\frac{1}{3}
+        \]
+      </div>
+      <p><b>Langkah 2 — Periksa syarat konvergensi.</b></p>
+      <div class="formula">
+        \[
+        |r|=\left|\frac13\right|<1
+        \]
+      </div>
+      <p>Karena syarat terpenuhi, jumlah deret dapat dihitung.</p>
+      <p><b>Langkah 3 — Hitung jumlahnya.</b></p>
+      <div class="formula">
+        \[
+        \begin{aligned}
+        S_{\infty}&=\frac{a}{1-r}\\
+        &=\frac{6}{1-\frac13}\\
+        &=\frac{6}{\frac23}\\
+        &=9
+        \end{aligned}
+        \]
+      </div>
+      <p>Jadi, jumlah deret geometri tak hingga tersebut adalah <b>9</b>.</p>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">G. Ringkasan Rumus</h2>
+  <p class="sub reveal">Gunakan ringkasan ini untuk membedakan rumus berdasarkan jenis barisan atau deretnya.</p>
+  <div class="materi">
+    <article class="card reveal">
+      <h3>Barisan Aritmetika</h3>
+      <div class="formula">\[b=U_n-U_{n-1}\]</div>
+      <div class="formula">\[U_n=a+(n-1)b\]</div>
+    </article>
+    <article class="card reveal">
+      <h3>Deret Aritmetika</h3>
+      <div class="formula">\[S_n=\frac{n}{2}(a+U_n)\]</div>
+      <div class="formula">\[S_n=\frac{n}{2}\left(2a+(n-1)b\right)\]</div>
+    </article>
+    <article class="card reveal">
+      <h3>Barisan Geometri</h3>
+      <div class="formula">\[r=\frac{U_n}{U_{n-1}}\]</div>
+      <div class="formula">\[U_n=a\,r^{n-1}\]</div>
+    </article>
+    <article class="card reveal">
+      <h3>Deret Geometri Berhingga</h3>
+      <div class="formula">\[
+      S_n=\frac{a(r^n-1)}{r-1}
+      =\frac{a(1-r^n)}{1-r},\quad r\ne1
+      \]</div>
+      <p>Jika \(r=1\), gunakan \(S_n=na\).</p>
+    </article>
+    <article class="card reveal">
+      <h3>Deret Geometri Tak Hingga</h3>
+      <div class="formula">\[
+      S_{\infty}=\frac{a}{1-r},\quad |r|<1
+      \]</div>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">Simulasi Interaktif</h2>
+  <p class="sub reveal">Ubah nilai suku pertama, beda, rasio, dan banyak suku. Hasil barisan serta jumlahnya akan diperbarui secara otomatis.</p>
+  <div class="card widget reveal" data-widget="seq">
+    <h3>Generator Barisan dan Deret</h3>
+    <p class="hint">Simulasi menampilkan pola aritmetika dan geometri secara berdampingan.</p>
+    <div class="row">
+      <div><label for="seq-a">a — suku pertama</label><input id="seq-a" name="a" type="number" value="2" step="any"></div>
+      <div><label for="seq-d">b — beda aritmetika</label><input id="seq-d" name="d" type="number" value="3" step="any"></div>
+      <div><label for="seq-r">r — rasio geometri</label><input id="seq-r" name="r" type="number" value="2" step="any"></div>
+      <div><label for="seq-n">n — banyak suku</label><input id="seq-n" name="n" type="number" value="5" min="1" max="10" step="1"></div>
+    </div>
+    <div class="out" aria-live="polite"></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="reveal">Uji Pemahaman</h2>
+  <p class="sub reveal">Pilih satu jawaban yang paling tepat untuk setiap pertanyaan.</p>
+  <div class="card reveal">
+    <div id="quiz"></div>
+    <p id="score" aria-live="polite"></p>
+  </div>
+  <script type="application/json" id="quiz-data">
+  [
+    {"q":"Barisan 4, 7, 10, 13, ... memiliki beda sebesar ...","o":["2","3","4","5"],"a":1},
+    {"q":"Suku ke-8 dari barisan aritmetika 5, 8, 11, ... adalah ...","o":["24","26","27","29"],"a":1},
+    {"q":"Rasio barisan geometri 3, 6, 12, 24, ... adalah ...","o":["2","3","4","6"],"a":0},
+    {"q":"Suku ke-5 dari barisan geometri 2, 6, 18, ... adalah ...","o":["54","108","162","486"],"a":2},
+    {"q":"Jumlah 5 suku pertama deret 2 + 4 + 6 + 8 + 10 adalah ...","o":["20","25","30","35"],"a":2},
+    {"q":"Syarat deret geometri tak hingga mempunyai jumlah hingga adalah ...","o":["r > 1","r = 1","|r| < 1","|r| > 1"],"a":2}
+  ]
+  </script>
+</section>
+
+<section>
+  <div class="pager">
+    <a class="btn ghost" href="index.html">← Beranda</a>
+    <a class="btn" href="kelompok2.html">Kelompok 2 →</a>
+  </div>
+</section>
+
+<section class="source-note">
+  <h2>Referensi Pembelajaran</h2>
+  <p>Materi disusun dengan mengacu pada Bab 1 “Barisan dan Deret” dalam buku Matematika untuk SMA/MA/SMK/MAK Kelas XII (Edisi Revisi, 2025), khususnya pembahasan barisan aritmetika, barisan geometri, deret aritmetika, deret geometri, dan deret geometri tak hingga.</p>
+  <p><a href="https://static.sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_XII_Rev.pdf" target="_blank" rel="noopener noreferrer">Buka buku sumber ↗</a></p>
+</section>
+
+<footer>Dibuat dengan 🩵 oleh Kelompok 1–5 · Tugas Matematika</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
